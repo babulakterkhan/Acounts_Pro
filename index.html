@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SHERKHALI GOVT. WOMEN'S COLLEGE</title>
+    <title>EDUME - Finance Manager</title>
     
-    <!-- Minimal CSS for fast loading -->
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <style>
-        /* ========== CRITICAL CSS (First Paint) ========== */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         }
         
         body {
@@ -57,7 +58,7 @@
         }
         
         .login-title {
-            font-size: 28px;
+            font-size: 24px;
             font-weight: 800;
             color: #1e293b;
             margin-bottom: 10px;
@@ -85,7 +86,7 @@
             margin-bottom: 8px;
         }
         
-        input {
+        input, select, textarea {
             width: 100%;
             padding: 12px 15px;
             border: 2px solid #e2e8f0;
@@ -94,7 +95,7 @@
             transition: all 0.3s ease;
         }
         
-        input:focus {
+        input:focus, select:focus, textarea:focus {
             outline: none;
             border-color: #4f46e5;
             box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
@@ -193,17 +194,8 @@
             gap: 15px;
         }
         
-        .logo-icon {
-            font-size: 0px;
-        }
-        
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-        
         .logo-text h1 {
-            font-size: 24px;
+            font-size: 20px;
             font-weight: 800;
         }
         
@@ -217,7 +209,6 @@
             gap: 10px;
         }
         
-        /* Company Logo in Header */
         #company-logo-container {
             display: none;
             align-items: center;
@@ -228,6 +219,9 @@
             max-height: 40px;
             max-width: 120px;
             object-fit: contain;
+            background: white;
+            border-radius: 5px;
+            padding: 2px;
         }
         
         /* Quick Stats */
@@ -314,7 +308,6 @@
             text-align: center;
         }
         
-        /* Logout Button in Sidebar */
         .logout-btn {
             margin-top: 30px;
             padding: 12px 15px;
@@ -357,7 +350,7 @@
             to { opacity: 1; transform: translateY(0); }
         }
         
-        /* Form Styles */
+        /* Form Card */
         .form-card {
             background: white;
             border-radius: 15px;
@@ -372,94 +365,17 @@
             gap: 20px;
         }
         
-        .form-group {
-            margin-bottom: 15px;
+        .card-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
         
-        .form-group label {
-            display: block;
-            font-size: 14px;
-            font-weight: 600;
-            color: #475569;
-            margin-bottom: 8px;
-        }
-        
-        input, select, textarea {
-            width: 100%;
-            padding: 12px 15px;
-            border: 2px solid #e2e8f0;
-            border-radius: 10px;
-            font-size: 14px;
-            transition: all 0.3s ease;
-        }
-        
-        input:focus, select:focus, textarea:focus {
-            outline: none;
-            border-color: #4f46e5;
-            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
-        }
-        
-        /* File Upload Styles */
-        .file-upload-container {
-            border: 2px dashed #e2e8f0;
-            border-radius: 10px;
-            padding: 20px;
-            text-align: center;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            background: #f8fafc;
-        }
-        
-        .file-upload-container:hover {
-            border-color: #4f46e5;
-            background: #f1f5f9;
-        }
-        
-        .file-upload-container.dragover {
-            border-color: #10b981;
-            background: rgba(16, 185, 129, 0.05);
-        }
-        
-        .file-upload-icon {
-            font-size: 48px;
-            color: #94a3b8;
-            margin-bottom: 10px;
-        }
-        
-        .file-upload-text {
-            color: #64748b;
-            margin-bottom: 10px;
-        }
-        
-        .file-upload-button {
-            background: #4f46e5;
-            color: white;
-            padding: 8px 16px;
-            border-radius: 6px;
-            border: none;
-            cursor: pointer;
-            font-size: 14px;
-            transition: all 0.3s ease;
-        }
-        
-        .file-upload-button:hover {
-            background: #4338ca;
-        }
-        
-        .uploaded-image-preview {
-            margin-top: 15px;
-            text-align: center;
-        }
-        
-        .uploaded-image-preview img {
-            max-height: 100px;
-            max-width: 200px;
-            object-fit: contain;
-            border-radius: 8px;
-            border: 1px solid #e2e8f0;
-        }
-        
-        /* Button Styles */
+        /* Buttons */
         .btn {
             padding: 12px 24px;
             border: none;
@@ -510,12 +426,6 @@
             color: #475569;
         }
         
-        /* Print Button Special */
-        .btn-print {
-            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-            color: white;
-        }
-        
         /* Table Styles */
         .table-container {
             background: white;
@@ -554,7 +464,7 @@
             background: #f8fafc;
         }
         
-        /* Tag Styles */
+        /* Tags */
         .tag {
             padding: 6px 12px;
             border-radius: 20px;
@@ -619,65 +529,242 @@
             border-left: 4px solid #3b82f6;
         }
         
-        /* Restricted Section */
-        .restricted-section {
-            position: relative;
-            opacity: 0.7;
-            pointer-events: none;
-            user-select: none;
+        .notification.warning {
+            border-left: 4px solid #f59e0b;
         }
         
-        .restricted-overlay {
+        /* File Upload */
+        .file-upload-container {
+            border: 2px dashed #e2e8f0;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #f8fafc;
+        }
+        
+        .file-upload-container:hover {
+            border-color: #4f46e5;
+            background: #f1f5f9;
+        }
+        
+        .file-upload-container.dragover {
+            border-color: #10b981;
+            background: rgba(16, 185, 129, 0.05);
+        }
+        
+        .file-upload-icon {
+            font-size: 48px;
+            color: #94a3b8;
+            margin-bottom: 10px;
+        }
+        
+        .file-upload-text {
+            color: #64748b;
+            margin-bottom: 10px;
+        }
+        
+        .file-upload-button {
+            background: #4f46e5;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+        
+        .file-upload-button:hover {
+            background: #4338ca;
+        }
+        
+        .uploaded-image-preview {
+            margin-top: 15px;
+            text-align: center;
+        }
+        
+        .uploaded-image-preview img {
+            max-height: 100px;
+            max-width: 200px;
+            object-fit: contain;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        /* Action Buttons */
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .action-btn {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        
+        .edit-btn {
+            background: rgba(59, 130, 246, 0.1);
+            color: #3b82f6;
+        }
+        
+        .delete-btn {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+        }
+        
+        .amount-cell {
+            font-weight: 700;
+            font-size: 16px;
+        }
+        
+        .amount-cell.income {
+            color: #10b981;
+        }
+        
+        .amount-cell.expense {
+            color: #ef4444;
+        }
+        
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 20px;
+        }
+        
+        .page-btn {
+            padding: 8px 16px;
+            border: 2px solid #e2e8f0;
+            background: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .page-btn:hover:not(:disabled) {
+            border-color: #4f46e5;
+            color: #4f46e5;
+        }
+        
+        .page-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .page-info {
+            display: flex;
+            align-items: center;
+            padding: 0 10px;
+        }
+        
+        /* Filter Section */
+        .filter-section {
+            background: #f8fafc;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #64748b;
+        }
+        
+        .empty-state i {
+            font-size: 48px;
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+        
+        /* Modal */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            padding: 20px;
+        }
+        
+        .modal.active {
+            display: flex;
+        }
+        
+        .modal-content {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 500px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        /* Switch */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+        
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        
+        .slider {
             position: absolute;
+            cursor: pointer;
             top: 0;
             left: 0;
             right: 0;
             bottom: 0;
-            background: rgba(255, 255, 255, 0.9);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            z-index: 10;
-            border-radius: 10px;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 34px;
         }
         
-        .restricted-icon {
-            font-size: 48px;
-            color: #ef4444;
-            margin-bottom: 15px;
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 16px;
+            width: 16px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
         }
         
-        .restricted-text {
-            color: #64748b;
-            font-size: 16px;
-            font-weight: 600;
-            margin-bottom: 10px;
+        input:checked + .slider {
+            background-color: #4f46e5;
         }
         
-        .restricted-hint {
-            color: #94a3b8;
-            font-size: 14px;
+        input:checked + .slider:before {
+            transform: translateX(26px);
         }
         
         /* Print Styles */
         @media print {
             .no-print {
                 display: none !important;
-            }
-            
-            .notification {
-                display: none !important;
-            }
-            
-            #notification-container {
-                display: none !important;
-            }
-            
-            .app-container {
-                box-shadow: none;
-                border-radius: 0;
-                max-width: 100%;
             }
             
             .sidebar, .header-actions, .btn:not(.print-only) {
@@ -715,7 +802,6 @@
                 page-break-inside: avoid;
             }
             
-            /* Company Print Header */
             .print-company-header {
                 text-align: center;
                 margin-bottom: 20px;
@@ -739,12 +825,6 @@
                 font-size: 12px;
                 color: #666;
                 margin-bottom: 10px;
-            }
-            
-            .print-report-title {
-                font-size: 16px;
-                margin-bottom: 10px;
-                color: #333;
             }
             
             .print-footer {
@@ -820,263 +900,12 @@
             }
         }
         
-        /* Deferred styles */
-        .skeleton {
-            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
-            background-size: 200% 100%;
-            animation: loading 1.5s infinite;
-            border-radius: 8px;
-        }
-        
-        .modal {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.5);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            z-index: 1000;
-            padding: 20px;
-        }
-        
-        .modal.active {
-            display: flex;
-            animation: fadeIn 0.3s ease;
-        }
-        
-        .modal-content {
-            background: white;
-            border-radius: 20px;
-            padding: 30px;
-            max-width: 500px;
-            width: 100%;
-            max-height: 90vh;
-            overflow-y: auto;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-        }
-        
-        .pagination {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            margin-top: 20px;
-            padding: 20px;
-        }
-        
-        .page-btn {
-            padding: 8px 16px;
-            border: 2px solid #e2e8f0;
-            background: white;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        
-        .page-btn.active {
-            background: #4f46e5;
-            color: white;
-            border-color: #4f46e5;
-        }
-        
-        .page-btn:hover:not(.active) {
-            border-color: #4f46e5;
-            color: #4f46e5;
-        }
-        
-        .filter-section {
-            background: #f8fafc;
-            border-radius: 15px;
-            padding: 20px;
-            margin-bottom: 20px;
-        }
-        
-        .empty-state {
-            text-align: center;
-            padding: 60px 20px;
-            color: #64748b;
-        }
-        
-        .empty-state i {
-            font-size: 48px;
-            color: #cbd5e1;
-            margin-bottom: 20px;
-        }
-        
-        .action-buttons {
-            display: flex;
-            gap: 10px;
-            margin-top: 10px;
-        }
-        
-        .action-btn {
-            padding: 6px 12px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 12px;
-        }
-        
-        .edit-btn {
-            background: rgba(59, 130, 246, 0.1);
-            color: #3b82f6;
-        }
-        
-        .delete-btn {
-            background: rgba(239, 68, 68, 0.1);
-            color: #ef4444;
-        }
-        
-        .amount-cell {
-            font-weight: 700;
-            font-size: 16px;
-        }
-        
-        .amount-cell.income {
-            color: #10b981;
-        }
-        
-        .amount-cell.expense {
-            color: #ef4444;
-        }
-        
-        .trend-up {
-            color: #10b981;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-        
-        .trend-down {
-            color: #ef4444;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-        
-        .card-title {
-            font-size: 18px;
-            font-weight: 700;
-            color: #1e293b;
-            margin-bottom: 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .badge {
-            padding: 4px 8px;
-            border-radius: 6px;
-            font-size: 11px;
-            font-weight: 700;
-        }
-        
-        .badge-new {
-            background: rgba(16, 185, 129, 0.1);
-            color: #10b981;
-        }
-        
-        .badge-updated {
-            background: rgba(59, 130, 246, 0.1);
-            color: #3b82f6;
-        }
-        
-        /* Switch for auto-backup */
-        .switch {
-            position: relative;
-            display: inline-block;
-            width: 50px;
-            height: 24px;
-        }
-        
-        .switch input {
-            opacity: 0;
-            width: 0;
-            height: 0;
-        }
-        
-        .slider {
-            position: absolute;
-            cursor: pointer;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-color: #ccc;
-            transition: .4s;
-            border-radius: 34px;
-        }
-        
-        .slider:before {
-            position: absolute;
-            content: "";
-            height: 16px;
-            width: 16px;
-            left: 4px;
-            bottom: 4px;
-            background-color: white;
-            transition: .4s;
-            border-radius: 50%;
-        }
-        
-        input:checked + .slider {
-            background-color: #4f46e5;
-        }
-        
-        input:checked + .slider:before {
-            transform: translateX(26px);
-        }
-        
-        /* Company Preview */
-        #company-preview {
-            background: #f8fafc;
-            border-radius: 10px;
-            padding: 15px;
-            margin-top: 20px;
-        }
-        
-        .company-preview-content {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-        
-        #preview-logo {
-            display: none;
-        }
-        
-        #preview-logo img {
-            max-height: 40px;
-            max-width: 100px;
-            object-fit: contain;
-        }
-        
-        .preview-text {
-            flex: 1;
-        }
-        
-        #preview-name {
-            font-weight: bold;
-            font-size: 16px;
-            margin-bottom: 3px;
-        }
-        
-        #preview-tagline {
-            font-size: 12px;
-            color: #64748b;
-            margin-bottom: 5px;
-        }
-        
-        #preview-address {
-            font-size: 11px;
-            color: #64748b;
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+            20%, 40%, 60%, 80% { transform: translateX(5px); }
         }
     </style>
-    
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <!-- Loading Screen -->
@@ -1090,7 +919,7 @@
         <div class="login-logo">
             <i class="fas fa-lock"></i>
         </div>
-        <h1 class="login-title">SHERKHALI GOVT. WOMEN'S COLLEGE</h1>
+        <h1 class="login-title">EDUME</h1>
         <p class="login-subtitle">Secure Financial Management System</p>
         
         <div class="login-form">
@@ -1114,13 +943,12 @@
             </button>
             
             <p class="login-info">
-                Default: admin / admin123<br>
-                Change password in settings after login
+                Default: admin / admin123
             </p>
         </div>
     </div>
 
-    <!-- Main App Container (Initially Hidden) -->
+    <!-- Main App Container -->
     <div id="app-container" class="app-container">
         <!-- Notification Container -->
         <div id="notification-container"></div>
@@ -1128,7 +956,6 @@
         <!-- Header -->
         <header class="app-header">
             <div class="logo">
-                <!-- Company Logo Container -->
                 <div id="company-logo-container">
                     <img id="company-logo" src="" alt="Company Logo">
                 </div>
@@ -1139,7 +966,7 @@
                 </div>
             </div>
             
-            <div class="header-actions">
+            <div class="header-actions no-print">
                 <button class="btn btn-primary" onclick="showAddTransaction()">
                     <i class="fas fa-plus"></i>
                     Add Transaction
@@ -1148,7 +975,7 @@
                     <i class="fas fa-download"></i>
                     Export
                 </button>
-                <button class="btn btn-info no-print" onclick="printDashboard()">
+                <button class="btn btn-info" onclick="printDashboard()">
                     <i class="fas fa-print"></i>
                     Print
                 </button>
@@ -1160,28 +987,19 @@
             <div class="stat-card balance">
                 <h3>Total Balance</h3>
                 <div class="value" id="total-balance">$0.00</div>
-                <div class="trend" id="balance-trend">
-                    <i class="fas fa-arrow-up"></i>
-                    <span>0%</span>
-                </div>
+                <div class="trend" id="balance-trend"></div>
             </div>
             
             <div class="stat-card income">
                 <h3>Total Income</h3>
                 <div class="value" id="total-income">$0.00</div>
-                <div class="trend" id="income-trend">
-                    <i class="fas fa-arrow-up"></i>
-                    <span>0%</span>
-                </div>
+                <div class="trend" id="income-trend"></div>
             </div>
             
             <div class="stat-card expense">
                 <h3>Total Expenses</h3>
                 <div class="value" id="total-expense">$0.00</div>
-                <div class="trend" id="expense-trend">
-                    <i class="fas fa-arrow-down"></i>
-                    <span>0%</span>
-                </div>
+                <div class="trend" id="expense-trend"></div>
             </div>
             
             <div class="stat-card transactions">
@@ -1197,7 +1015,7 @@
         <!-- Main Content -->
         <div class="main-content">
             <!-- Sidebar -->
-            <nav class="sidebar">
+            <nav class="sidebar no-print">
                 <div class="nav-item active" onclick="showView('dashboard')">
                     <i class="fas fa-tachometer-alt"></i>
                     <span>Dashboard</span>
@@ -1238,12 +1056,6 @@
                     <span>Settings</span>
                 </div>
                 
-                <div class="nav-item" onclick="window.print()">
-                    <i class="fas fa-print"></i>
-                    <span>Print Current View</span>
-                </div>
-                
-                <!-- Logout Button -->
                 <button class="logout-btn" onclick="logout()">
                     <i class="fas fa-sign-out-alt"></i>
                     Logout
@@ -1254,18 +1066,7 @@
             <main class="content-area" id="content-area">
                 <!-- Dashboard View -->
                 <div id="dashboard-view" class="view active">
-                    <!-- Print Header (Only shows when printing) -->
-                    <div class="print-only print-company-header" style="display: none;">
-                        <div id="print-company-logo" style="display: none;">
-                            <img src="" alt="Company Logo" class="print-company-logo">
-                        </div>
-                        <h1 id="print-company-name" class="print-company-name">SHERKHALI GOVT. WOMEN'S COLLEGE Manager Pro</h1>
-                        <div id="print-company-address" class="print-company-address"></div>
-                        <div class="print-report-title">Dashboard Report | Generated on: <span id="print-date"></span></div>
-                        <hr>
-                    </div>
-                    
-                    <!-- Add Transaction Form (Initially hidden) -->
+                    <!-- Add Transaction Form -->
                     <div id="add-transaction-form" class="form-card no-print" style="display: none;">
                         <div class="card-title">
                             <span>Add New Transaction</span>
@@ -1277,7 +1078,7 @@
                         <div class="form-grid">
                             <div class="form-group">
                                 <label for="tx-date">Date</label>
-                                <input type="date" id="tx-date" value="">
+                                <input type="date" id="tx-date">
                             </div>
                             
                             <div class="form-group">
@@ -1287,9 +1088,7 @@
                             
                             <div class="form-group">
                                 <label for="tx-category">Category</label>
-                                <select id="tx-category">
-                                    <!-- Categories will be loaded dynamically -->
-                                </select>
+                                <select id="tx-category"></select>
                             </div>
                             
                             <div class="form-group">
@@ -1321,17 +1120,9 @@
                     <div class="form-card">
                         <div class="card-title">
                             <span>Monthly Overview</span>
-                            <div style="display: flex; gap: 10px;">
-                                <select id="chart-month" style="width: auto; padding: 8px 12px;">
-                                    <!-- Months will be populated -->
-                                </select>
-                                <button class="btn btn-print no-print" onclick="printChart()">
-                                    <i class="fas fa-print"></i>
-                                    Print Chart
-                                </button>
-                            </div>
+                            <select id="chart-month" style="width: auto; padding: 8px 12px;"></select>
                         </div>
-                        <div class="chart-container" id="monthly-chart">
+                        <div class="chart-container">
                             <canvas id="finance-chart"></canvas>
                         </div>
                     </div>
@@ -1340,15 +1131,9 @@
                     <div class="form-card">
                         <div class="card-title">
                             <span>Recent Transactions</span>
-                            <div style="display: flex; gap: 10px;">
-                                <button class="btn btn-outline btn-sm" onclick="showView('transactions')">
-                                    View All <i class="fas fa-arrow-right"></i>
-                                </button>
-                                <button class="btn btn-print no-print" onclick="printRecentTransactions()">
-                                    <i class="fas fa-print"></i>
-                                    Print
-                                </button>
-                            </div>
+                            <button class="btn btn-outline btn-sm" onclick="showView('transactions')">
+                                View All <i class="fas fa-arrow-right"></i>
+                            </button>
                         </div>
                         
                         <div class="table-container">
@@ -1363,50 +1148,21 @@
                                         <th class="no-print">Actions</th>
                                     </tr>
                                 </thead>
-                                <tbody id="recent-transactions-body">
-                                    <!-- Transactions will be loaded here -->
-                                </tbody>
+                                <tbody id="recent-transactions-body"></tbody>
                             </table>
                         </div>
-                    </div>
-                    
-                    <!-- Print Footer -->
-                    <div class="print-only print-footer" style="display: none;">
-                        <p>SHERKHALI GOVT. WOMEN'S COLLEGE - Page 1 of 1</p>
-                        <p>Confidential Financial Document</p>
                     </div>
                 </div>
 
                 <!-- Transactions View -->
                 <div id="transactions-view" class="view">
                     <div class="form-card">
-                        <!-- Print Header -->
-                        <div class="print-only print-company-header" style="display: none;">
-                            <div id="print-company-logo-tx" style="display: none;">
-                                <img src="" alt="Company Logo" class="print-company-logo">
-                            </div>
-                            <h1 id="print-company-name-tx" class="print-company-name">SHERKHALI GOVT. WOMEN'S COLLEGE</h1>
-                            <div id="print-company-address-tx" class="print-company-address"></div>
-                            <div class="print-report-title">Transaction Report | Generated on: <span class="current-date"></span></div>
-                            <hr>
-                        </div>
-                        
                         <div class="card-title">
                             <span>All Transactions</span>
-                            <div style="display: flex; gap: 10px;">
-                                <button class="btn btn-primary no-print" onclick="showAddTransaction()">
-                                    <i class="fas fa-plus"></i>
-                                    Add New
-                                </button>
-                                <button class="btn btn-print no-print" onclick="printTransactions()">
-                                    <i class="fas fa-print"></i>
-                                    Print All
-                                </button>
-                                <button class="btn btn-info no-print" onclick="printFilteredTransactions()">
-                                    <i class="fas fa-print"></i>
-                                    Print Filtered
-                                </button>
-                            </div>
+                            <button class="btn btn-primary no-print" onclick="showAddTransaction()">
+                                <i class="fas fa-plus"></i>
+                                Add New
+                            </button>
                         </div>
                         
                         <!-- Filters -->
@@ -1421,18 +1177,9 @@
                                 </div>
                                 
                                 <div class="form-group">
-                                    <label>Amount Range</label>
-                                    <div style="display: flex; gap: 10px;">
-                                        <input type="number" id="filter-min-amount" placeholder="Min">
-                                        <input type="number" id="filter-max-amount" placeholder="Max">
-                                    </div>
-                                </div>
-                                
-                                <div class="form-group">
                                     <label>Category</label>
                                     <select id="filter-category">
                                         <option value="all">All Categories</option>
-                                        <!-- Categories will be loaded -->
                                     </select>
                                 </div>
                                 
@@ -1470,46 +1217,19 @@
                                         <th class="no-print">Actions</th>
                                     </tr>
                                 </thead>
-                                <tbody id="all-transactions-body">
-                                    <!-- All transactions will be loaded here -->
-                                </tbody>
+                                <tbody id="all-transactions-body"></tbody>
                             </table>
                         </div>
                         
                         <!-- Pagination -->
                         <div class="pagination no-print" id="pagination">
-                            <button class="page-btn" onclick="changePage(-1)">
+                            <button class="page-btn" onclick="changePage(-1)" id="prev-page">
                                 <i class="fas fa-chevron-left"></i>
                             </button>
                             <span class="page-info">Page <span id="current-page">1</span></span>
-                            <button class="page-btn" onclick="changePage(1)">
+                            <button class="page-btn" onclick="changePage(1)" id="next-page">
                                 <i class="fas fa-chevron-right"></i>
                             </button>
-                        </div>
-                        
-                        <!-- Print Summary -->
-                        <div class="print-only" style="margin-top: 20px; padding: 15px; border: 1px solid #ddd; display: none;">
-                            <h4>Transaction Summary</h4>
-                            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
-                                <div>
-                                    <strong>Total Transactions:</strong> <span id="print-total-tx">0</span>
-                                </div>
-                                <div>
-                                    <strong>Total Income:</strong> <span id="print-total-income">$0.00</span>
-                                </div>
-                                <div>
-                                    <strong>Total Expense:</strong> <span id="print-total-expense">$0.00</span>
-                                </div>
-                                <div>
-                                    <strong>Net Balance:</strong> <span id="print-net-balance">$0.00</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- Print Footer -->
-                        <div class="print-only print-footer" style="display: none;">
-                            <p>SHERKHALI GOVT. WOMEN'S COLLEGE - Transaction Report</p>
-                            <p>Page <span class="page-number">1</span> of <span class="total-pages">1</span></p>
                         </div>
                     </div>
                 </div>
@@ -1517,60 +1237,24 @@
                 <!-- Reports View -->
                 <div id="reports-view" class="view">
                     <div class="form-card">
-                        <!-- Print Header -->
-                        <div class="print-only print-company-header" style="display: none;">
-                            <div id="print-company-logo-report" style="display: none;">
-                                <img src="" alt="Company Logo" class="print-company-logo">
-                            </div>
-                            <h1 id="print-company-name-report" class="print-company-name">SHERKHALI GOVT. WOMEN'S COLLEGE</h1>
-                            <div id="print-company-address-report" class="print-company-address"></div>
-                            <div class="print-report-title">
-                                <span id="print-report-type">Monthly</span> Report | Generated on: <span class="current-date"></span>
-                            </div>
-                            <hr>
-                        </div>
-                        
                         <div class="card-title">
                             <span>Financial Reports</span>
-                            <div style="display: flex; gap: 10px;">
-                                <select id="report-type" style="width: auto;">
-                                    <option value="monthly">Monthly Report</option>
-                                    <option value="category">Category Report</option>
-                                    <option value="yearly">Yearly Report</option>
-                                </select>
-                                <button class="btn btn-primary no-print" onclick="generateReport()">
-                                    <i class="fas fa-eye"></i>
-                                    Preview
-                                </button>
-                                <button class="btn btn-info no-print" onclick="downloadReport()">
-                                    <i class="fas fa-download"></i>
-                                    Download
-                                </button>
-                                <button class="btn btn-print no-print" onclick="printReport()">
-                                    <i class="fas fa-print"></i>
-                                    Print
-                                </button>
-                            </div>
+                            <select id="report-type" style="width: auto;">
+                                <option value="monthly">Monthly Report</option>
+                                <option value="category">Category Report</option>
+                                <option value="yearly">Yearly Report</option>
+                            </select>
                         </div>
                         
                         <div id="report-content">
-                            <!-- Report content will be generated here -->
                             <div class="empty-state">
                                 <i class="fas fa-chart-bar"></i>
-                                <h3>No Report Generated</h3>
-                                <p>Select a report type and click "Preview" to view report</p>
-                                <div class="no-print" style="margin-top: 20px;">
-                                    <button class="btn btn-primary" onclick="generateReport()">
-                                        Generate Sample Report
-                                    </button>
-                                </div>
+                                <h3>Select Report Type</h3>
+                                <p>Choose a report type and click "Generate"</p>
+                                <button class="btn btn-primary" onclick="generateReport()" style="margin-top: 15px;">
+                                    Generate Report
+                                </button>
                             </div>
-                        </div>
-                        
-                        <!-- Print Footer -->
-                        <div class="print-only print-footer" style="display: none;">
-                            <p>SHERKHALI GOVT. WOMEN'S COLLEGE - Financial Report</p>
-                            <p>Confidential Document - For Internal Use Only</p>
                         </div>
                     </div>
                 </div>
@@ -1578,72 +1262,26 @@
                 <!-- Categories View -->
                 <div id="categories-view" class="view">
                     <div class="form-card">
-                        <!-- Print Header -->
-                        <div class="print-only print-company-header" style="display: none;">
-                            <div id="print-company-logo-cat" style="display: none;">
-                                <img src="" alt="Company Logo" class="print-company-logo">
-                            </div>
-                            <h1 id="print-company-name-cat" class="print-company-name">SHERKHALI GOVT. WOMEN'S COLLEGE</h1>
-                            <div id="print-company-address-cat" class="print-company-address"></div>
-                            <div class="print-report-title">Category Report | Generated on: <span class="current-date"></span></div>
-                            <hr>
-                        </div>
-                        
                         <div class="card-title">
                             <span>Manage Categories</span>
-                            <div style="display: flex; gap: 10px;">
-                                <button class="btn btn-primary no-print" onclick="showAddCategory()">
-                                    <i class="fas fa-plus"></i>
-                                    Add Category
-                                </button>
-                                <button class="btn btn-print no-print" onclick="printCategories()">
-                                    <i class="fas fa-print"></i>
-                                    Print Report
-                                </button>
-                            </div>
+                            <button class="btn btn-primary no-print" onclick="showAddCategory()">
+                                <i class="fas fa-plus"></i>
+                                Add Category
+                            </button>
                         </div>
                         
-                        <div id="categories-list">
-                            <!-- Categories will be loaded here -->
-                        </div>
-                        
-                        <!-- Print Footer -->
-                        <div class="print-only print-footer" style="display: none;">
-                            <p>SHERKHALI GOVT. WOMEN'S COLLEGE - Category Management Report</p>
-                        </div>
+                        <div id="categories-list"></div>
                     </div>
                 </div>
 
                 <!-- Budget View -->
                 <div id="budget-view" class="view">
                     <div class="form-card">
-                        <!-- Print Header -->
-                        <div class="print-only print-company-header" style="display: none;">
-                            <div id="print-company-logo-budget" style="display: none;">
-                                <img src="" alt="Company Logo" class="print-company-logo">
-                            </div>
-                            <h1 id="print-company-name-budget" class="print-company-name">SHERKHALI GOVT. WOMEN'S COLLEGE</h1>
-                            <div id="print-company-address-budget" class="print-company-address"></div>
-                            <div class="print-report-title">Budget Report | Generated on: <span class="current-date"></span></div>
-                            <hr>
-                        </div>
-                        
                         <div class="card-title">
                             <span>Budget Management</span>
-                            <div style="display: flex; gap: 10px;">
-                                <button class="btn btn-primary no-print" onclick="setBudget()">
-                                    <i class="fas fa-plus"></i>
-                                    Set Budget
-                                </button>
-                                <button class="btn btn-print no-print" onclick="printBudget()">
-                                    <i class="fas fa-print"></i>
-                                    Print Budget
-                                </button>
-                            </div>
                         </div>
                         
                         <div id="budget-content">
-                            <!-- Budget content will be loaded here -->
                             <div class="empty-state">
                                 <i class="fas fa-wallet"></i>
                                 <h3>No Budget Set</h3>
@@ -1652,11 +1290,6 @@
                                     Set Budget Now
                                 </button>
                             </div>
-                        </div>
-                        
-                        <!-- Print Footer -->
-                        <div class="print-only print-footer" style="display: none;">
-                            <p>SHERKHALI GOVT. WOMEN'S COLLEGE - Budget Planning Report</p>
                         </div>
                     </div>
                 </div>
@@ -1712,74 +1345,11 @@
                 <div id="settings-view" class="view">
                     <div class="form-card">
                         <div class="card-title">
-                            <span>Settings <span class="badge badge-updated" id="settings-badge" style="display: none;">PIN Required</span></span>
+                            <span>Settings</span>
                         </div>
                         
-                        <!-- Access Control Section -->
+                        <!-- Company Customization -->
                         <div style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #e2e8f0;">
-                            <h4 style="margin-bottom: 15px; color: #4f46e5;">
-                                <i class="fas fa-lock"></i> Access Control
-                            </h4>
-                            
-                            <div class="form-grid">
-                                <div class="form-group">
-                                    <label>Change Login Password</label>
-                                    <div style="display: flex; gap: 10px; align-items: center;">
-                                        <input type="password" id="new-login-password" placeholder="New password" style="flex: 1;">
-                                        <button class="btn btn-outline" onclick="changeLoginPassword()" id="change-password-btn">
-                                            <i class="fas fa-key"></i>
-                                            Change
-                                        </button>
-                                    </div>
-                                    <p style="color: #64748b; font-size: 12px; margin-top: 5px;">
-                                        Minimum 6 characters recommended
-                                    </p>
-                                </div>
-                                
-                                <div class="form-group">
-                                    <label>Admin PIN Code (4-6 digits)</label>
-                                    <div style="display: flex; gap: 10px; align-items: center;">
-                                        <input type="password" id="admin-pin-code" maxlength="6" pattern="[0-9]{4,6}" 
-                                               placeholder="Enter admin PIN" style="flex: 1;">
-                                        <button class="btn btn-outline" onclick="verifyAdminPin()" id="verify-pin-btn">
-                                            <i class="fas fa-check"></i>
-                                            Verify PIN
-                                        </button>
-                                    </div>
-                                    <p style="color: #64748b; font-size: 12px; margin-top: 5px;">
-                                        PIN is required to modify sensitive settings
-                                    </p>
-                                </div>
-                                
-                                <div class="form-group">
-                                    <label>Access Level</label>
-                                    <select id="access-level" disabled>
-                                        <option value="viewer">Viewer (Read Only)</option>
-                                        <option value="editor">Editor (Can Edit Transactions)</option>
-                                        <option value="admin">Admin (Full Access)</option>
-                                    </select>
-                                    <p style="color: #64748b; font-size: 12px; margin-top: 5px;">
-                                        Current: <span id="current-access-level">Checking...</span>
-                                    </p>
-                                </div>
-                            </div>
-                            
-                            <div id="pin-status" style="display: none; padding: 10px; border-radius: 8px; margin-top: 10px; background: #f0f9ff;">
-                                <i class="fas fa-info-circle" style="color: #3b82f6; margin-right: 8px;"></i>
-                                <span id="pin-status-text">PIN not verified</span>
-                            </div>
-                        </div>
-                        
-                        <!-- Company Customization Section -->
-                        <div style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #e2e8f0;" id="company-customization-section" class="restricted-section">
-                            <div class="restricted-overlay">
-                                <div class="restricted-icon">
-                                    <i class="fas fa-lock"></i>
-                                </div>
-                                <div class="restricted-text">Admin Access Required</div>
-                                <div class="restricted-hint">Verify admin PIN to modify company settings</div>
-                            </div>
-                            
                             <h4 style="margin-bottom: 15px; color: #4f46e5;">
                                 <i class="fas fa-building"></i> Company Customization
                             </h4>
@@ -1787,25 +1357,25 @@
                             <div class="form-grid">
                                 <div class="form-group">
                                     <label>Company Name</label>
-                                    <input type="text" id="company-name-input" placeholder="Enter company name" disabled>
+                                    <input type="text" id="company-name-input" placeholder="Enter company name">
                                 </div>
                                 
                                 <div class="form-group">
                                     <label>Company Address</label>
-                                    <textarea id="company-address-input" rows="2" placeholder="Enter company address" disabled></textarea>
+                                    <textarea id="company-address-input" rows="2" placeholder="Enter company address"></textarea>
                                 </div>
                                 
                                 <div class="form-group">
                                     <label>Tagline/Slogan</label>
-                                    <input type="text" id="company-tagline-input" placeholder="Enter tagline" disabled>
+                                    <input type="text" id="company-tagline-input" placeholder="Enter tagline">
                                 </div>
                             </div>
                             
-                            <!-- Logo Upload Section -->
+                            <!-- Logo Upload -->
                             <div class="form-group" style="margin-top: 20px;">
                                 <label>Company Logo</label>
                                 <div class="file-upload-container" id="logo-upload-container" 
-                                     onclick="if(isAdmin) document.getElementById('logo-file-input').click()"
+                                     onclick="document.getElementById('logo-file-input').click()"
                                      ondragover="handleDragOver(event)"
                                      ondragleave="handleDragLeave(event)"
                                      ondrop="handleDrop(event)">
@@ -1813,72 +1383,56 @@
                                         <i class="fas fa-cloud-upload-alt"></i>
                                     </div>
                                     <div class="file-upload-text">
-                                        Admin access required to upload logo
+                                        Drag & drop or click to upload logo
                                     </div>
-                                    <div style="font-size: 12px; color: #94a3b8; margin-bottom: 10px;">
-                                        PNG, JPG, SVG (Max 2MB)
-                                    </div>
-                                    <button type="button" class="file-upload-button" disabled>
+                                    <button type="button" class="file-upload-button">
                                         Choose Logo File
                                     </button>
                                     <input type="file" id="logo-file-input" accept=".png,.jpg,.jpeg,.svg,.gif" 
-                                           style="display: none;" onchange="handleLogoUpload(event)" disabled>
+                                           style="display: none;" onchange="handleLogoUpload(event)">
                                 </div>
                                 
-                                <!-- Uploaded Logo Preview -->
                                 <div id="uploaded-logo-preview" class="uploaded-image-preview" style="display: none;">
                                     <img id="logo-preview-image" src="" alt="Logo Preview">
                                     <div style="margin-top: 10px;">
-                                        <button type="button" class="action-btn delete-btn" onclick="removeLogo()" disabled>
+                                        <button type="button" class="action-btn delete-btn" onclick="removeLogo()">
                                             <i class="fas fa-trash"></i> Remove Logo
                                         </button>
                                     </div>
                                 </div>
-                                
-                                <!-- Logo URL Option -->
-                                <div style="margin-top: 15px;">
-                                    <label style="font-size: 12px; color: #64748b;">Or enter logo URL:</label>
-                                    <input type="text" id="company-logo-url" placeholder="https://example.com/logo.png" 
-                                           style="font-size: 12px; padding: 8px 12px;" disabled>
-                                </div>
                             </div>
                             
                             <div style="display: flex; gap: 10px; margin-top: 15px;">
-                                <button class="btn btn-primary" onclick="updateCompanyInfo()" disabled>
+                                <button class="btn btn-primary" onclick="updateCompanyInfo()">
                                     <i class="fas fa-save"></i>
                                     Update Company Info
                                 </button>
-                                <button class="btn btn-outline" onclick="resetCompanyInfo()" disabled>
+                                <button class="btn btn-outline" onclick="resetCompanyInfo()">
                                     Reset to Default
                                 </button>
                             </div>
+                        </div>
+                        
+                        <!-- Access Control -->
+                        <div style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #e2e8f0;">
+                            <h4 style="margin-bottom: 15px; color: #4f46e5;">
+                                <i class="fas fa-lock"></i> Access Control
+                            </h4>
                             
-                            <!-- Company Info Preview -->
-                            <div id="company-preview" style="display: none;">
-                                <h5 style="margin-bottom: 10px; color: #475569;">Preview:</h5>
-                                <div class="company-preview-content">
-                                    <div id="preview-logo">
-                                        <img src="" alt="Logo Preview">
-                                    </div>
-                                    <div class="preview-text">
-                                        <div id="preview-name"></div>
-                                        <div id="preview-tagline"></div>
-                                        <div id="preview-address"></div>
-                                    </div>
+                            <div class="form-group">
+                                <label>Change Login Password</label>
+                                <div style="display: flex; gap: 10px;">
+                                    <input type="password" id="new-login-password" placeholder="New password" style="flex: 1;">
+                                    <button class="btn btn-outline" onclick="changeLoginPassword()">
+                                        <i class="fas fa-key"></i>
+                                        Change
+                                    </button>
                                 </div>
                             </div>
                         </div>
                         
-                        <!-- System Settings Section -->
-                        <div style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #e2e8f0;" id="system-settings-section" class="restricted-section">
-                            <div class="restricted-overlay">
-                                <div class="restricted-icon">
-                                    <i class="fas fa-lock"></i>
-                                </div>
-                                <div class="restricted-text">Admin Access Required</div>
-                                <div class="restricted-hint">Verify admin PIN to modify system settings</div>
-                            </div>
-                            
+                        <!-- System Settings -->
+                        <div style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #e2e8f0;">
                             <h4 style="margin-bottom: 15px; color: #4f46e5;">
                                 <i class="fas fa-cogs"></i> System Settings
                             </h4>
@@ -1886,7 +1440,7 @@
                             <div class="form-grid">
                                 <div class="form-group">
                                     <label>Currency</label>
-                                    <select id="currency-setting" disabled>
+                                    <select id="currency-setting">
                                         <option value="USD">US Dollar ($)</option>
                                         <option value="EUR">Euro (€)</option>
                                         <option value="GBP">British Pound (£)</option>
@@ -1897,7 +1451,7 @@
                                 
                                 <div class="form-group">
                                     <label>Date Format</label>
-                                    <select id="date-format-setting" disabled>
+                                    <select id="date-format-setting">
                                         <option value="YYYY-MM-DD">YYYY-MM-DD</option>
                                         <option value="MM/DD/YYYY">MM/DD/YYYY</option>
                                         <option value="DD/MM/YYYY">DD/MM/YYYY</option>
@@ -1906,47 +1460,30 @@
                                 
                                 <div class="form-group">
                                     <label>Theme</label>
-                                    <select id="theme-setting" disabled>
+                                    <select id="theme-setting">
                                         <option value="light">Light</option>
                                         <option value="dark">Dark</option>
                                     </select>
                                 </div>
-                                
-                                <div class="form-group">
-                                    <label>Change PIN Code (4-6 digits)</label>
-                                    <input type="password" id="pin-code" maxlength="6" pattern="[0-9]{4,6}" 
-                                           placeholder="Set new PIN" disabled>
-                                    <p style="color: #64748b; font-size: 12px; margin-top: 5px;">
-                                        Leave blank to keep current PIN
-                                    </p>
-                                </div>
                             </div>
                             
-                            <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0;">
-                                <button class="btn btn-primary" onclick="saveSettings()" disabled>
+                            <div style="margin-top: 30px;">
+                                <button class="btn btn-primary" onclick="saveSettings()">
                                     <i class="fas fa-save"></i>
                                     Save Settings
                                 </button>
-                                <button class="btn btn-outline" onclick="resetSettings()" style="margin-left: 10px;" disabled>
+                                <button class="btn btn-outline" onclick="resetSettings()" style="margin-left: 10px;">
                                     Reset to Defaults
                                 </button>
                             </div>
                         </div>
                         
-                        <!-- Danger Zone Section -->
-                        <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0;" id="danger-zone-section" class="restricted-section">
-                            <div class="restricted-overlay">
-                                <div class="restricted-icon">
-                                    <i class="fas fa-exclamation-triangle"></i>
-                                </div>
-                                <div class="restricted-text">Admin Access Required</div>
-                                <div class="restricted-hint">Verify admin PIN to access danger zone</div>
-                            </div>
-                            
+                        <!-- Danger Zone -->
+                        <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0;">
                             <h4 style="margin-bottom: 15px; color: #ef4444;">
                                 <i class="fas fa-exclamation-triangle"></i> Danger Zone
                             </h4>
-                            <button class="btn btn-danger" onclick="clearAllData()" disabled>
+                            <button class="btn btn-danger" onclick="clearAllData()">
                                 <i class="fas fa-trash"></i>
                                 Clear All Data
                             </button>
@@ -1954,34 +1491,13 @@
                                 This will delete all transactions, categories, and settings
                             </p>
                         </div>
-                        
-                        <!-- Session Info -->
-                        <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0;">
-                            <h5 style="margin-bottom: 10px; color: #64748b;">Session Information</h5>
-                            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 12px;">
-                                <div>
-                                    <strong>Access Level:</strong> <span id="session-access-level">Viewer</span>
-                                </div>
-                                <div>
-                                    <strong>PIN Status:</strong> <span id="session-pin-status">Not Verified</span>
-                                </div>
-                                <div>
-                                    <strong>Session Expires:</strong> <span id="session-expiry">-</span>
-                                </div>
-                                <div>
-                                    <button class="btn btn-outline btn-sm" onclick="lockSettings()" id="lock-settings-btn" style="display: none;">
-                                        <i class="fas fa-lock"></i> Lock Settings
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </main>
         </div>
     </div>
 
-    <!-- Modal for Edit Transaction -->
+    <!-- Edit Modal -->
     <div class="modal" id="edit-modal">
         <div class="modal-content">
             <h3 style="margin-bottom: 20px;">Edit Transaction</h3>
@@ -1999,9 +1515,7 @@
                     
                     <div class="form-group">
                         <label>Category</label>
-                        <select id="edit-category" required>
-                            <!-- Categories will be loaded -->
-                        </select>
+                        <select id="edit-category" required></select>
                     </div>
                     
                     <div class="form-group">
@@ -2019,86 +1533,76 @@
                 </div>
                 
                 <div style="display: flex; gap: 10px; margin-top: 20px;">
-                    <button type="submit" class="btn btn-primary">
-                        Update Transaction
-                    </button>
-                    <button type="button" class="btn btn-outline" onclick="closeEditModal()">
-                        Cancel
-                    </button>
+                    <button type="submit" class="btn btn-primary">Update Transaction</button>
+                    <button type="button" class="btn btn-outline" onclick="closeEditModal()">Cancel</button>
                 </div>
             </form>
         </div>
     </div>
 
-    <!-- Chart.js Library -->
+    <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-    <!-- Main Application Script -->
     <script>
     // =================== CONFIGURATION ===================
-    const APP_VERSION = '3.0';
-    const APP_NAME = 'FinanceManagerPro';
+    const APP_VERSION = "3.0";
+    const APP_NAME = "FinanceManagerPro";
     const MAX_LOGO_SIZE = 2 * 1024 * 1024; // 2MB
     
     // =================== GLOBAL VARIABLES ===================
     let transactions = [];
     let categories = [];
     let settings = {};
-    let currentView = 'dashboard';
+    let currentView = "dashboard";
     let currentPage = 1;
     let itemsPerPage = 10;
     let currentFilters = {};
     let financeChart = null;
-    let isAdmin = false;
-    let adminSessionExpiry = null;
-    let adminPIN = '';
     let isLoggedIn = false;
     
     // =================== INITIALIZATION ===================
-    window.addEventListener('DOMContentLoaded', function() {
-        console.log('DOM loaded, initializing app...');
+    window.addEventListener("DOMContentLoaded", function() {
+        console.log("DOM loaded, initializing app...");
         
-        // Check if user is already logged in
+        // Set today's date
+        const today = new Date().toISOString().split("T")[0];
+        const txDate = document.getElementById("tx-date");
+        const filterStart = document.getElementById("filter-start-date");
+        const filterEnd = document.getElementById("filter-end-date");
+        
+        if (txDate) txDate.value = today;
+        if (filterStart) filterStart.value = today;
+        if (filterEnd) filterEnd.value = today;
+        
+        // Check login status
         checkLoginStatus();
         
-        // Set today's date in date inputs
-        const today = new Date().toISOString().split('T')[0];
-        document.getElementById('tx-date').value = today;
-        document.getElementById('filter-start-date').value = today;
-        document.getElementById('filter-end-date').value = today;
-        
-        // Set print date
-        const now = new Date();
-        document.getElementById('print-date').textContent = now.toLocaleDateString();
-        document.querySelectorAll('.current-date').forEach(el => {
-            el.textContent = now.toLocaleDateString();
-        });
-        
-        // Load data if logged in
-        if (isLoggedIn) {
-            loadAppData();
-            
-            // Initialize UI with a small delay
-            setTimeout(() => {
-                initUI();
-                hideLoader();
-                console.log('App initialized successfully!');
-            }, 300);
-        } else {
-            // Show login screen
-            hideLoader();
+        // Enter key for login
+        const loginPassword = document.getElementById("login-password");
+        if (loginPassword) {
+            loginPassword.addEventListener("keypress", function(e) {
+                if (e.key === "Enter") login();
+            });
         }
         
-        // Enter key for login
-        document.getElementById('login-password').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                login();
-            }
-        });
+        // Auto-hide loader
+        setTimeout(hideLoader, 2000);
     });
     
-    // =================== LOGIN SYSTEM ===================
+    // =================== HELPER FUNCTIONS ===================
+    function encode(str) {
+        return btoa(str);
+    }
     
+    function decode(str) {
+        try {
+            return atob(str);
+        } catch {
+            return str;
+        }
+    }
+    
+    // =================== LOGIN SYSTEM ===================
     function checkLoginStatus() {
         const loginData = localStorage.getItem(`${APP_NAME}_login`);
         if (loginData) {
@@ -2106,210 +1610,173 @@
             const now = new Date().getTime();
             
             if (now < login.expiry) {
-                // Login session is still valid
                 isLoggedIn = true;
                 showApp();
+                loadAppData();
+                setTimeout(() => initUI(), 300);
                 return true;
             } else {
-                // Session expired
                 localStorage.removeItem(`${APP_NAME}_login`);
                 isLoggedIn = false;
                 showLogin();
+                return false;
             }
+        } else {
+            isLoggedIn = false;
+            showLogin();
+            return false;
         }
-        return false;
     }
     
     function login() {
-        const username = document.getElementById('login-username').value.trim();
-        const password = document.getElementById('login-password').value.trim();
-        const errorElement = document.getElementById('login-error');
+        const username = document.getElementById("login-username").value.trim();
+        const password = document.getElementById("login-password").value.trim();
+        const errorElement = document.getElementById("login-error");
         
-        // Load login credentials
         const loginSettings = localStorage.getItem(`${APP_NAME}_login_settings`);
-        let validUsername = 'admin';
-        let validPassword = 'admin123';
+        let validUsername = "admin";
+        let validPassword = "admin123";
         
         if (loginSettings) {
             const settings = JSON.parse(loginSettings);
-            validUsername = settings.username || 'admin';
-            validPassword = settings.password || 'admin123';
+            validUsername = settings.username || "admin";
+            validPassword = decode(settings.password) || "admin123";
         }
         
-        // Validate credentials
         if (username === validUsername && password === validPassword) {
-            // Successful login
             isLoggedIn = true;
             
-            // Create login session (24 hours)
             const now = new Date();
-            const expiry = new Date(now.getTime() + 24 * 60 * 60 * 1000); // 24 hours
+            const expiry = new Date(now.getTime() + 24 * 60 * 60 * 1000);
             
-            const loginData = {
+            localStorage.setItem(`${APP_NAME}_login`, JSON.stringify({
                 username: username,
                 expiry: expiry.getTime(),
                 loginTime: now.getTime()
-            };
+            }));
             
-            localStorage.setItem(`${APP_NAME}_login`, JSON.stringify(loginData));
-            
-            // Clear password field
-            document.getElementById('login-password').value = '';
-            
-            // Load app data
+            document.getElementById("login-password").value = "";
             loadAppData();
-            
-            // Show app
             showApp();
             
-            // Initialize UI
             setTimeout(() => {
                 initUI();
-                showNotification('Login successful!', 'success');
+                showNotification("Login successful!", "success");
             }, 100);
             
         } else {
-            // Invalid credentials
-            errorElement.style.display = 'block';
-            document.getElementById('login-password').value = '';
-            document.getElementById('login-password').focus();
+            if (errorElement) {
+                errorElement.style.display = "block";
+            }
+            document.getElementById("login-password").value = "";
+            document.getElementById("login-password").focus();
             
-            // Shake animation
-            document.getElementById('login-container').style.animation = 'shake 0.5s';
-            setTimeout(() => {
-                document.getElementById('login-container').style.animation = '';
-            }, 500);
+            const container = document.getElementById("login-container");
+            if (container) {
+                container.style.animation = "shake 0.5s";
+                setTimeout(() => container.style.animation = "", 500);
+            }
         }
     }
     
     function logout() {
-        if (!confirm('Are you sure you want to logout?')) {
-            return;
-        }
+        if (!confirm("Are you sure you want to logout?")) return;
         
-        // Clear login session
         localStorage.removeItem(`${APP_NAME}_login`);
         isLoggedIn = false;
-        
-        // Show login screen
         showLogin();
-        
-        // Reset admin session
-        lockSettings();
-        
-        // Show notification
-        showNotification('Logged out successfully', 'info');
+        showNotification("Logged out successfully", "info");
     }
     
     function changeLoginPassword() {
-        if (!isAdmin) {
-            showNotification('Admin access required to change login password', 'error');
-            return;
-        }
-        
-        const newPassword = document.getElementById('new-login-password').value.trim();
+        const newPassword = document.getElementById("new-login-password").value.trim();
         
         if (!newPassword) {
-            showNotification('Please enter a new password', 'error');
+            showNotification("Please enter a new password", "error");
             return;
         }
         
         if (newPassword.length < 3) {
-            showNotification('Password must be at least 3 characters', 'error');
+            showNotification("Password must be at least 3 characters", "error");
             return;
         }
         
-        // Save new login credentials
-        const loginSettings = {
-            username: 'admin',
-            password: newPassword
-        };
+        localStorage.setItem(`${APP_NAME}_login_settings`, JSON.stringify({
+            username: "admin",
+            password: encode(newPassword)
+        }));
         
-        localStorage.setItem(`${APP_NAME}_login_settings`, JSON.stringify(loginSettings));
-        
-        // Clear input
-        document.getElementById('new-login-password').value = '';
-        
-        showNotification('Login password changed successfully!', 'success');
+        document.getElementById("new-login-password").value = "";
+        showNotification("Login password changed successfully!", "success");
     }
     
     function showLogin() {
-        document.getElementById('login-container').style.display = 'block';
-        document.getElementById('app-container').style.display = 'none';
-        document.getElementById('login-username').focus();
+        const loginContainer = document.getElementById("login-container");
+        const appContainer = document.getElementById("app-container");
+        
+        if (loginContainer) loginContainer.style.display = "block";
+        if (appContainer) appContainer.style.display = "none";
+        
+        const usernameInput = document.getElementById("login-username");
+        if (usernameInput) usernameInput.focus();
     }
     
     function showApp() {
-        document.getElementById('login-container').style.display = 'none';
-        document.getElementById('app-container').style.display = 'flex';
+        const loginContainer = document.getElementById("login-container");
+        const appContainer = document.getElementById("app-container");
+        
+        if (loginContainer) loginContainer.style.display = "none";
+        if (appContainer) appContainer.style.display = "flex";
     }
     
     // =================== DATA MANAGEMENT ===================
-    
     function loadAppData() {
-        console.log('Loading app data...');
         try {
             // Load transactions
             const txData = localStorage.getItem(`${APP_NAME}_transactions`);
-            if (txData) {
-                transactions = JSON.parse(txData);
-                console.log(`Loaded ${transactions.length} transactions`);
-            }
+            transactions = txData ? JSON.parse(txData) : [];
             
             // Load categories
             const catData = localStorage.getItem(`${APP_NAME}_categories`);
             categories = catData ? JSON.parse(catData) : [
-                'Salary', 'Business', 'Freelance', 'Investment',
-                'Food', 'Shopping', 'Transport', 'Entertainment',
-                'Bills', 'Healthcare', 'Education', 'Other'
+                "Salary", "Business", "Freelance", "Investment",
+                "Food", "Shopping", "Transport", "Entertainment",
+                "Bills", "Healthcare", "Education", "Other"
             ];
-            console.log(`Loaded ${categories.length} categories`);
             
             // Load settings
             const settingsData = localStorage.getItem(`${APP_NAME}_settings`);
             if (settingsData) {
                 settings = JSON.parse(settingsData);
-                // Ensure company object exists
                 if (!settings.company) {
                     settings.company = {
-                        name: 'SHERKHALI GOVT. WOMEN'S COLLEGE',
-                        address: '',
-                        logoUrl: '',
+                        name: "SHERKHALI GOVT. WOMEN'S COLLEGE",
+                        address: "",
+                        logoUrl: "",
                         logoData: null,
-                        tagline: 'Track & Manage Your Finances'
+                        tagline: "Track & Manage Your Finances"
                     };
                 }
             } else {
-                // Default settings
                 settings = {
-                    currency: 'USD',
-                    dateFormat: 'YYYY-MM-DD',
-                    theme: 'light',
+                    currency: "USD",
+                    dateFormat: "YYYY-MM-DD",
+                    theme: "light",
                     autoBackup: false,
-                    adminPIN: '',
                     company: {
-                        name: 'SHERKHALI GOVT. WOMEN'S COLLEGE',
-                        address: '',
-                        logoUrl: '',
+                        name: "SHERKHALI GOVT. WOMEN'S COLLEGE",
+                        address: "",
+                        logoUrl: "",
                         logoData: null,
-                        tagline: 'Track & Manage Your Finances'
+                        tagline: "Track & Manage Your Finances"
                     }
                 };
             }
-            console.log('Settings loaded');
             
-            // Load admin PIN
-            adminPIN = settings.adminPIN || '';
-            
-            // Apply settings
             applySettings();
             
-            // Check if admin session is still valid
-            checkAdminSession();
-            
         } catch (error) {
-            console.error('Error loading data:', error);
-            showNotification('Error loading data. Using defaults.', 'error');
+            console.error("Error loading data:", error);
             resetToDefaults();
         }
     }
@@ -2320,1059 +1787,261 @@
             localStorage.setItem(`${APP_NAME}_categories`, JSON.stringify(categories));
             localStorage.setItem(`${APP_NAME}_settings`, JSON.stringify(settings));
             
-            // Auto-backup if enabled
             if (settings.autoBackup) {
                 createAutoBackup();
             }
-            
         } catch (error) {
-            console.error('Error saving data:', error);
-            showNotification('Error saving data!', 'error');
+            console.error("Error saving data:", error);
+            showNotification("Error saving data!", "error");
         }
     }
     
     function resetToDefaults() {
         transactions = [];
         categories = [
-            'Salary', 'Business', 'Freelance', 'Investment',
-            'Food', 'Shopping', 'Transport', 'Entertainment',
-            'Bills', 'Healthcare', 'Education', 'Other'
+            "Salary", "Business", "Freelance", "Investment",
+            "Food", "Shopping", "Transport", "Entertainment",
+            "Bills", "Healthcare", "Education", "Other"
         ];
         settings = {
-            currency: 'USD',
-            dateFormat: 'YYYY-MM-DD',
-            theme: 'light',
+            currency: "USD",
+            dateFormat: "YYYY-MM-DD",
+            theme: "light",
             autoBackup: false,
-            adminPIN: '',
             company: {
-                name: 'SHERKHALI GOVT. WOMEN'S COLLEGE',
-                address: '',
-                logoUrl: '',
+                name: "SHERKHALI GOVT. WOMEN'S COLLEGE",
+                address: "",
+                logoUrl: "",
                 logoData: null,
-                tagline: 'Track & Manage Your Finances'
+                tagline: "Track & Manage Your Finances"
             }
         };
-        adminPIN = '';
         saveAppData();
     }
     
-    // =================== ADMIN ACCESS CONTROL ===================
-    
-    function checkAdminSession() {
-        const sessionData = localStorage.getItem(`${APP_NAME}_admin_session`);
-        if (sessionData) {
-            const session = JSON.parse(sessionData);
-            const now = new Date().getTime();
-            
-            if (now < session.expiry) {
-                // Session is still valid
-                isAdmin = true;
-                adminSessionExpiry = new Date(session.expiry);
-                updateSessionDisplay();
-                unlockSettings();
-                
-                showNotification('Admin session restored', 'info');
-                return true;
-            } else {
-                // Session expired
-                localStorage.removeItem(`${APP_NAME}_admin_session`);
-                isAdmin = false;
-                adminSessionExpiry = null;
-                lockSettings();
-            }
-        }
-        return false;
-    }
-    
-    function verifyAdminPin() {
-        const pinInput = document.getElementById('admin-pin-code');
-        const enteredPin = pinInput.value.trim();
-        
-        if (!enteredPin) {
-            showNotification('Please enter a PIN', 'error');
-            return;
-        }
-        
-        if (enteredPin.length < 4 || enteredPin.length > 6) {
-            showNotification('PIN must be 4-6 digits', 'error');
-            return;
-        }
-        
-        // If no PIN is set yet, set it now
-        if (!adminPIN) {
-            adminPIN = enteredPin;
-            settings.adminPIN = enteredPin;
-            saveAppData();
-            
-            // Start admin session
-            startAdminSession();
-            showNotification('Admin PIN set successfully!', 'success');
-            return;
-        }
-        
-        // Verify existing PIN
-        if (enteredPin === adminPIN) {
-            // Start admin session
-            startAdminSession();
-            showNotification('PIN verified! Admin access granted', 'success');
-        } else {
-            showNotification('Incorrect PIN', 'error');
-            pinInput.value = '';
-            pinInput.focus();
-        }
-    }
-    
-    function startAdminSession() {
-        isAdmin = true;
-        const now = new Date();
-        // Session lasts for 30 minutes
-        adminSessionExpiry = new Date(now.getTime() + 30 * 60000);
-        
-        // Save session to localStorage
-        const sessionData = {
-            expiry: adminSessionExpiry.getTime(),
-            started: now.getTime()
-        };
-        localStorage.setItem(`${APP_NAME}_admin_session`, JSON.stringify(sessionData));
-        
-        // Clear PIN input
-        document.getElementById('admin-pin-code').value = '';
-        
-        // Update UI
-        unlockSettings();
-        updateSessionDisplay();
-        
-        // Start session expiry timer
-        startSessionTimer();
-    }
-    
-    function lockSettings() {
-        isAdmin = false;
-        adminSessionExpiry = null;
-        
-        // Remove session from localStorage
-        localStorage.removeItem(`${APP_NAME}_admin_session`);
-        
-        // Lock all restricted sections
-        document.querySelectorAll('.restricted-section').forEach(section => {
-            section.classList.add('restricted-section');
-            section.style.opacity = '0.7';
-            section.style.pointerEvents = 'none';
-        });
-        
-        // Disable all inputs in restricted sections
-        document.querySelectorAll('#company-customization-section input, #company-customization-section select, #company-customization-section textarea, #company-customization-section button').forEach(el => {
-            el.disabled = true;
-        });
-        
-        document.querySelectorAll('#system-settings-section input, #system-settings-section select, #system-settings-section button').forEach(el => {
-            el.disabled = true;
-        });
-        
-        document.querySelectorAll('#danger-zone-section button').forEach(el => {
-            el.disabled = true;
-        });
-        
-        // Update UI
-        updateSessionDisplay();
-        showNotification('Settings locked', 'info');
-    }
-    
-    function unlockSettings() {
-        // Unlock all restricted sections
-        document.querySelectorAll('.restricted-section').forEach(section => {
-            section.classList.remove('restricted-section');
-            section.style.opacity = '1';
-            section.style.pointerEvents = 'auto';
-            
-            // Remove overlay if exists
-            const overlay = section.querySelector('.restricted-overlay');
-            if (overlay) {
-                overlay.remove();
-            }
-        });
-        
-        // Enable all inputs in restricted sections
-        document.querySelectorAll('#company-customization-section input, #company-customization-section select, #company-customization-section textarea, #company-customization-section button:not([disabled])').forEach(el => {
-            el.disabled = false;
-        });
-        
-        document.querySelectorAll('#system-settings-section input, #system-settings-section select, #system-settings-section button').forEach(el => {
-            el.disabled = false;
-        });
-        
-        document.querySelectorAll('#danger-zone-section button').forEach(el => {
-            el.disabled = false;
-        });
-        
-        // Update UI
-        updateSessionDisplay();
-    }
-    
-    function updateSessionDisplay() {
-        const pinStatus = document.getElementById('pin-status');
-        const pinStatusText = document.getElementById('pin-status-text');
-        const settingsBadge = document.getElementById('settings-badge');
-        const sessionAccessLevel = document.getElementById('session-access-level');
-        const sessionPinStatus = document.getElementById('session-pin-status');
-        const sessionExpiry = document.getElementById('session-expiry');
-        const lockSettingsBtn = document.getElementById('lock-settings-btn');
-        const currentAccessLevel = document.getElementById('current-access-level');
-        
-        if (isAdmin && adminSessionExpiry) {
-            // Admin session active
-            pinStatus.style.display = 'block';
-            pinStatus.style.background = '#f0f9ff';
-            pinStatusText.innerHTML = '<i class="fas fa-check-circle" style="color: #10b981; margin-right: 5px;"></i> Admin session active';
-            
-            settingsBadge.style.display = 'inline-block';
-            settingsBadge.textContent = 'Admin Mode';
-            settingsBadge.style.background = 'rgba(16, 185, 129, 0.1)';
-            settingsBadge.style.color = '#10b981';
-            
-            sessionAccessLevel.textContent = 'Admin';
-            sessionPinStatus.textContent = 'Verified';
-            
-            const timeLeft = Math.max(0, Math.floor((adminSessionExpiry - new Date()) / 60000));
-            sessionExpiry.textContent = `${timeLeft} minutes`;
-            
-            lockSettingsBtn.style.display = 'block';
-            currentAccessLevel.textContent = 'Admin (Full Access)';
-            
-        } else if (adminPIN) {
-            // PIN is set but not verified
-            pinStatus.style.display = 'block';
-            pinStatus.style.background = '#fff7ed';
-            pinStatusText.innerHTML = '<i class="fas fa-exclamation-circle" style="color: #f59e0b; margin-right: 5px;"></i> Enter admin PIN to modify settings';
-            
-            settingsBadge.style.display = 'inline-block';
-            settingsBadge.textContent = 'PIN Required';
-            settingsBadge.style.background = 'rgba(245, 158, 11, 0.1)';
-            settingsBadge.style.color = '#f59e0b';
-            
-            sessionAccessLevel.textContent = 'Viewer';
-            sessionPinStatus.textContent = 'Not Verified';
-            sessionExpiry.textContent = '-';
-            
-            lockSettingsBtn.style.display = 'none';
-            currentAccessLevel.textContent = 'Viewer (Read Only)';
-            
-        } else {
-            // No PIN set
-            pinStatus.style.display = 'block';
-            pinStatus.style.background = '#fef2f2';
-            pinStatusText.innerHTML = '<i class="fas fa-info-circle" style="color: #ef4444; margin-right: 5px;"></i> Set admin PIN to protect settings';
-            
-            settingsBadge.style.display = 'inline-block';
-            settingsBadge.textContent = 'Unsecured';
-            settingsBadge.style.background = 'rgba(239, 68, 68, 0.1)';
-            settingsBadge.style.color = '#ef4444';
-            
-            sessionAccessLevel.textContent = 'Admin';
-            sessionPinStatus.textContent = 'Not Set';
-            sessionExpiry.textContent = '-';
-            
-            lockSettingsBtn.style.display = 'none';
-            currentAccessLevel.textContent = 'Admin (No PIN Set)';
-            
-            // Auto-unlock if no PIN is set
-            isAdmin = true;
-            unlockSettings();
-        }
-    }
-    
-    function startSessionTimer() {
-        // Check every minute if session has expired
-        setInterval(() => {
-            if (isAdmin && adminSessionExpiry && new Date() >= adminSessionExpiry) {
-                lockSettings();
-                showNotification('Admin session expired', 'warning');
-            }
-        }, 60000); // Check every minute
-    }
-    
     // =================== COMPANY CUSTOMIZATION ===================
-    
     function loadCompanyInfo() {
-        // Ensure company object exists
         if (!settings.company) {
             settings.company = {
-                name: 'SHERKHALI GOVT. WOMEN'S COLLEGE',
-                address: '',
-                logoUrl: '',
+                name: "SHERKHALI GOVT. WOMEN'S COLLEGE",
+                address: "",
+                logoUrl: "",
                 logoData: null,
-                tagline: 'Track & Manage Your Finances'
+                tagline: "Track & Manage Your Finances"
             };
         }
         
         const company = settings.company;
         
         // Update header
-        document.getElementById('company-name').textContent = company.name;
-        document.getElementById('company-tagline').textContent = company.tagline;
+        const companyNameEl = document.getElementById("company-name");
+        const companyTaglineEl = document.getElementById("company-tagline");
+        
+        if (companyNameEl) companyNameEl.textContent = company.name;
+        if (companyTaglineEl) companyTaglineEl.textContent = company.tagline;
         
         // Update settings form
-        document.getElementById('company-name-input').value = company.name;
-        document.getElementById('company-address-input').value = company.address || '';
-        document.getElementById('company-tagline-input').value = company.tagline;
-        document.getElementById('company-logo-url').value = company.logoUrl || '';
+        const nameInput = document.getElementById("company-name-input");
+        const addressInput = document.getElementById("company-address-input");
+        const taglineInput = document.getElementById("company-tagline-input");
         
-        // Display logo
+        if (nameInput) nameInput.value = company.name;
+        if (addressInput) addressInput.value = company.address || "";
+        if (taglineInput) taglineInput.value = company.tagline;
+        
         displayCompanyLogo();
-        
-        // Update preview
-        updateCompanyPreview();
     }
     
     function displayCompanyLogo() {
         const company = settings.company;
-        const logoContainer = document.getElementById('company-logo-container');
-        const logoImg = document.getElementById('company-logo');
-        const uploadedPreview = document.getElementById('uploaded-logo-preview');
-        const previewImg = document.getElementById('logo-preview-image');
+        const logoContainer = document.getElementById("company-logo-container");
+        const logoImg = document.getElementById("company-logo");
+        const uploadedPreview = document.getElementById("uploaded-logo-preview");
+        const previewImg = document.getElementById("logo-preview-image");
+        
+        if (!logoContainer || !logoImg) return;
         
         if (company.logoData) {
-            // Show uploaded logo from data URL
             logoImg.src = company.logoData;
-            logoContainer.style.display = 'flex';
-            
-            // Show in preview
-            previewImg.src = company.logoData;
-            uploadedPreview.style.display = 'block';
-        } else if (company.logoUrl && company.logoUrl.trim() !== '') {
-            // Show logo from URL
+            logoContainer.style.display = "flex";
+            if (previewImg) previewImg.src = company.logoData;
+            if (uploadedPreview) uploadedPreview.style.display = "block";
+        } else if (company.logoUrl && company.logoUrl.trim() !== "") {
             logoImg.src = company.logoUrl;
-            logoContainer.style.display = 'flex';
-            
-            // Show in preview
-            previewImg.src = company.logoUrl;
-            uploadedPreview.style.display = 'block';
+            logoContainer.style.display = "flex";
+            if (previewImg) previewImg.src = company.logoUrl;
+            if (uploadedPreview) uploadedPreview.style.display = "block";
         } else {
-            // Hide logo
-            logoContainer.style.display = 'none';
-            uploadedPreview.style.display = 'none';
+            logoContainer.style.display = "none";
+            if (uploadedPreview) uploadedPreview.style.display = "none";
         }
     }
     
     function updateCompanyInfo() {
-        if (!isAdmin) {
-            showNotification('Admin access required to update company info', 'error');
-            return;
-        }
+        const companyName = document.getElementById("company-name-input").value.trim();
+        const companyAddress = document.getElementById("company-address-input").value.trim();
+        const tagline = document.getElementById("company-tagline-input").value.trim();
         
-        const companyName = document.getElementById('company-name-input').value.trim();
-        const companyAddress = document.getElementById('company-address-input').value.trim();
-        const tagline = document.getElementById('company-tagline-input').value.trim();
-        const logoUrl = document.getElementById('company-logo-url').value.trim();
-        
-        // Validation
         if (!companyName) {
-            showNotification('Company name is required!', 'error');
+            showNotification("Company name is required!", "error");
             return;
         }
         
-        // Ensure company object exists in settings
-        if (!settings.company) {
-            settings.company = {};
-        }
+        if (!settings.company) settings.company = {};
         
-        // Update company info (preserve existing logoData)
         settings.company.name = companyName;
         settings.company.address = companyAddress;
-        settings.company.tagline = tagline || 'Track & Manage Your Finances';
-        settings.company.logoUrl = logoUrl;
-        // Keep existing logoData if not changing logo
-        if (!settings.company.logoData) {
-            settings.company.logoData = null;
-        }
+        settings.company.tagline = tagline || "Track & Manage Your Finances";
         
-        // Save data
         saveAppData();
-        
-        // Update UI immediately
         loadCompanyInfo();
-        
-        // Update print headers
-        setupPrintHeader();
-        
-        showNotification('Company information updated successfully!', 'success');
+        showNotification("Company information updated successfully!", "success");
     }
     
     function resetCompanyInfo() {
-        if (!isAdmin) {
-            showNotification('Admin access required to reset company info', 'error');
-            return;
-        }
-        
-        if (!confirm('Reset to default company information?')) {
-            return;
-        }
+        if (!confirm("Reset to default company information?")) return;
         
         settings.company = {
-            name: 'SHERKHALI GOVT. WOMEN'S COLLEGE',
-            address: '',
-            logoUrl: '',
+            name: "SHERKHALI GOVT. WOMEN'S COLLEGE",
+            address: "",
+            logoUrl: "",
             logoData: null,
-            tagline: 'Track & Manage Your Finances'
+            tagline: "Track & Manage Your Finances"
         };
         
-        // Save data
         saveAppData();
-        
-        // Update UI
         loadCompanyInfo();
-        
-        showNotification('Company information reset to default!', 'success');
+        showNotification("Company information reset to default!", "success");
     }
     
-    function updateCompanyPreview() {
-        const company = settings.company || {};
-        const previewDiv = document.getElementById('company-preview');
-        
-        if (company.name || company.address || company.tagline) {
-            previewDiv.style.display = 'block';
-            
-            document.getElementById('preview-name').textContent = company.name || '';
-            document.getElementById('preview-tagline').textContent = company.tagline || '';
-            document.getElementById('preview-address').textContent = company.address || '';
-            
-            if ((company.logoData || company.logoUrl) && (company.logoData || company.logoUrl.trim() !== '')) {
-                document.getElementById('preview-logo').style.display = 'block';
-                document.getElementById('preview-logo').querySelector('img').src = company.logoData || company.logoUrl;
-            } else {
-                document.getElementById('preview-logo').style.display = 'none';
-            }
-        } else {
-            previewDiv.style.display = 'none';
-        }
+    // =================== LOGO UPLOAD ===================
+    function handleDragOver(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const container = document.getElementById("logo-upload-container");
+        if (container) container.classList.add("dragover");
     }
     
-    // =================== LOGO UPLOAD FUNCTIONS ===================
-    
-    function handleDragOver(event) {
-        if (!isAdmin) return;
-        event.preventDefault();
-        event.stopPropagation();
-        const container = document.getElementById('logo-upload-container');
-        container.classList.add('dragover');
+    function handleDragLeave(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const container = document.getElementById("logo-upload-container");
+        if (container) container.classList.remove("dragover");
     }
     
-    function handleDragLeave(event) {
-        if (!isAdmin) return;
-        event.preventDefault();
-        event.stopPropagation();
-        const container = document.getElementById('logo-upload-container');
-        container.classList.remove('dragover');
+    function handleDrop(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const container = document.getElementById("logo-upload-container");
+        if (container) container.classList.remove("dragover");
+        
+        const files = e.dataTransfer.files;
+        if (files.length > 0) handleLogoFile(files[0]);
     }
     
-    function handleDrop(event) {
-        if (!isAdmin) {
-            showNotification('Admin access required to upload logo', 'error');
-            return;
-        }
-        
-        event.preventDefault();
-        event.stopPropagation();
-        const container = document.getElementById('logo-upload-container');
-        container.classList.remove('dragover');
-        
-        const files = event.dataTransfer.files;
-        if (files.length > 0) {
-            handleLogoFile(files[0]);
-        }
-    }
-    
-    function handleLogoUpload(event) {
-        if (!isAdmin) {
-            showNotification('Admin access required to upload logo', 'error');
-            return;
-        }
-        
-        const file = event.target.files[0];
-        if (file) {
-            handleLogoFile(file);
-        }
+    function handleLogoUpload(e) {
+        const file = e.target.files[0];
+        if (file) handleLogoFile(file);
     }
     
     function handleLogoFile(file) {
-        // Check file size
         if (file.size > MAX_LOGO_SIZE) {
-            showNotification('Logo file size should be less than 2MB', 'error');
+            showNotification("Logo file size should be less than 2MB", "error");
             return;
         }
         
-        // Check file type
-        const validTypes = ['image/png', 'image/jpeg', 'image/jpg', 'image/svg+xml', 'image/gif'];
+        const validTypes = ["image/png", "image/jpeg", "image/jpg", "image/svg+xml", "image/gif"];
         if (!validTypes.includes(file.type)) {
-            showNotification('Please upload a valid image file (PNG, JPG, SVG, GIF)', 'error');
+            showNotification("Please upload a valid image file (PNG, JPG, SVG, GIF)", "error");
             return;
         }
         
-        // Read file as data URL
         const reader = new FileReader();
         reader.onload = function(e) {
-            const logoData = e.target.result;
+            if (!settings.company) settings.company = {};
+            settings.company.logoData = e.target.result;
+            settings.company.logoUrl = "";
             
-            // Ensure company object exists
-            if (!settings.company) {
-                settings.company = {};
-            }
-            
-            // Save logo data in settings
-            settings.company.logoData = logoData;
-            settings.company.logoUrl = '';
-            
-            // Clear URL input
-            document.getElementById('company-logo-url').value = '';
-            
-            // Save data
             saveAppData();
-            
-            // Update display
             displayCompanyLogo();
-            updateCompanyPreview();
-            
-            showNotification('Logo uploaded successfully!', 'success');
-        };
-        reader.onerror = function() {
-            showNotification('Error reading logo file', 'error');
+            showNotification("Logo uploaded successfully!", "success");
         };
         reader.readAsDataURL(file);
     }
     
     function removeLogo() {
-        if (!isAdmin) {
-            showNotification('Admin access required to remove logo', 'error');
-            return;
-        }
+        if (!confirm("Remove company logo?")) return;
         
-        if (!confirm('Remove company logo?')) {
-            return;
-        }
-        
-        if (!settings.company) {
-            settings.company = {};
-        }
+        if (!settings.company) settings.company = {};
         settings.company.logoData = null;
-        settings.company.logoUrl = '';
+        settings.company.logoUrl = "";
         
-        // Clear URL input
-        document.getElementById('company-logo-url').value = '';
-        
-        // Save data
         saveAppData();
-        
-        // Update display
         displayCompanyLogo();
-        updateCompanyPreview();
-        
-        showNotification('Logo removed successfully!', 'success');
-    }
-    
-    // =================== PRINT HEADER SETUP ===================
-    
-    function setupPrintHeader() {
-        const company = settings.company || {};
-        
-        // সকল প্রিন্ট হেডারে company info সেট করুন
-        const printHeaders = [
-            'print-company-name',
-            'print-company-name-tx',
-            'print-company-name-report',
-            'print-company-name-cat',
-            'print-company-name-budget'
-        ];
-        
-        printHeaders.forEach(id => {
-            const element = document.getElementById(id);
-            if (element) {
-                element.textContent = company.name || 'SHERKHALI GOVT. WOMEN'S COLLEGE';
-            }
-        });
-        
-        // Company address সেট করুন
-        const addressElements = [
-            'print-company-address',
-            'print-company-address-tx',
-            'print-company-address-report',
-            'print-company-address-cat',
-            'print-company-address-budget'
-        ];
-        
-        addressElements.forEach(id => {
-            const element = document.getElementById(id);
-            if (element) {
-                if (company.address && company.address.trim() !== '') {
-                    element.textContent = company.address;
-                    element.style.display = 'block';
-                } else {
-                    element.style.display = 'none';
-                }
-            }
-        });
-        
-        // Company logo সেট করুন
-        const logoContainers = [
-            'print-company-logo',
-            'print-company-logo-tx',
-            'print-company-logo-report',
-            'print-company-logo-cat',
-            'print-company-logo-budget'
-        ];
-        
-        logoContainers.forEach(id => {
-            const container = document.getElementById(id);
-            if (container) {
-                if (company.logoData) {
-                    const logoImg = container.querySelector('img');
-                    logoImg.src = company.logoData;
-                    container.style.display = 'block';
-                } else if (company.logoUrl && company.logoUrl.trim() !== '') {
-                    const logoImg = container.querySelector('img');
-                    logoImg.src = company.logoUrl;
-                    container.style.display = 'block';
-                } else {
-                    container.style.display = 'none';
-                }
-            }
-        });
-    }
-    
-    // =================== PRINT FUNCTIONS ===================
-    
-    function printDashboard() {
-        // Update print date
-        document.getElementById('print-date').textContent = new Date().toLocaleDateString();
-        
-        // Company info সেট আপ করুন
-        setupPrintHeader();
-        
-        // Direct print
-        window.print();
-    }
-    
-    function printRecentTransactions() {
-        const printContent = `
-            <!DOCTYPE html>
-            <html>
-            <head>
-                <title>Recent Transactions - SHERKHALI GOVT. WOMEN'S COLLEGE</title>
-                <style>
-                    body { font-family: Arial, sans-serif; padding: 20px; }
-                    .company-header { text-align: center; margin-bottom: 20px; }
-                    .company-logo { max-height: 60px; max-width: 200px; margin-bottom: 10px; }
-                    .company-name { font-size: 24px; font-weight: bold; margin-bottom: 5px; }
-                    .company-address { font-size: 12px; color: #666; margin-bottom: 10px; }
-                    .report-title { font-size: 14px; margin-bottom: 15px; border-bottom: 2px solid #4f46e5; padding-bottom: 10px; }
-                    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
-                    th { background: #f8fafc; padding: 12px; text-align: left; border-bottom: 2px solid #e2e8f0; }
-                    td { padding: 10px; border-bottom: 1px solid #eee; }
-                    .income { color: #10b981; font-weight: bold; }
-                    .expense { color: #ef4444; font-weight: bold; }
-                    .summary { margin-top: 30px; padding: 20px; background: #f8fafc; border-radius: 8px; }
-                </style>
-            </head>
-            <body>
-                <div class="company-header">
-                    ${settings.company?.logoData ? 
-                      `<img src="${settings.company.logoData}" alt="Company Logo" class="company-logo">` : 
-                      (settings.company?.logoUrl && settings.company.logoUrl.trim() !== '' ? 
-                       `<img src="${settings.company.logoUrl}" alt="Company Logo" class="company-logo">` : '')}
-                    <div class="company-name">${settings.company?.name || 'SHERKHALI GOVT. WOMEN'S COLLEGE'}</div>
-                    ${settings.company?.address && settings.company.address.trim() !== '' ? 
-                      `<div class="company-address">${settings.company.address}</div>` : ''}
-                </div>
-                
-                <div class="report-title">
-                    <strong>Recent Transactions Report</strong><br>
-                    Generated on: ${new Date().toLocaleDateString()}
-                </div>
-                
-                <p><strong>Total Transactions:</strong> ${transactions.length}</p>
-                
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Date</th>
-                            <th>Description</th>
-                            <th>Category</th>
-                            <th>Type</th>
-                            <th>Amount</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        ${transactions.slice(0, 10).map(t => `
-                            <tr>
-                                <td>${formatDate(t.date)}</td>
-                                <td>${t.description}</td>
-                                <td>${t.category}</td>
-                                <td>${t.type}</td>
-                                <td class="${t.type}">${t.type === 'income' ? '+' : '-'}${formatCurrency(t.amount)}</td>
-                            </tr>
-                        `).join('')}
-                    </tbody>
-                </table>
-                
-                <div class="summary">
-                    <h3>Quick Summary</h3>
-                    <p><strong>Recent Transactions:</strong> ${Math.min(10, transactions.length)} of ${transactions.length}</p>
-                    <p><strong>Date Range:</strong> Last 10 transactions</p>
-                </div>
-                
-                <div style="margin-top: 40px; text-align: center; color: #666; font-size: 12px;">
-                    <p>${settings.company?.name || 'SHERKHALI GOVT. WOMEN'S COLLEGE'} - Confidential Financial Document</p>
-                    <p>Generated on ${new Date().toLocaleString()}</p>
-                </div>
-            </body>
-            </html>
-        `;
-        
-        const printWindow = window.open('', '_blank');
-        printWindow.document.write(printContent);
-        printWindow.document.close();
-        printWindow.focus();
-        printWindow.print();
-        printWindow.close();
-    }
-    
-    function printTransactions() {
-        // Update print summary
-        const totalIncome = transactions.filter(t => t.type === 'income').reduce((sum, t) => sum + t.amount, 0);
-        const totalExpense = transactions.filter(t => t.type === 'expense').reduce((sum, t) => sum + t.amount, 0);
-        const netBalance = totalIncome - totalExpense;
-        
-        document.getElementById('print-total-tx').textContent = transactions.length;
-        document.getElementById('print-total-income').textContent = formatCurrency(totalIncome);
-        document.getElementById('print-total-expense').textContent = formatCurrency(totalExpense);
-        document.getElementById('print-net-balance').textContent = formatCurrency(netBalance);
-        
-        // Company info সেট আপ করুন
-        setupPrintHeader();
-        
-        // Direct print
-        window.print();
-    }
-    
-    function printFilteredTransactions() {
-        const filtered = getFilteredTransactions();
-        if (filtered.length === 0) {
-            showNotification('No transactions match the current filters!', 'warning');
-            return;
-        }
-        
-        // Create a custom print document for filtered transactions
-        let printContent = `
-            <!DOCTYPE html>
-            <html>
-            <head>
-                <title>Filtered Transactions Report</title>
-                <style>
-                    body { font-family: Arial, sans-serif; padding: 20px; }
-                    .company-header { text-align: center; margin-bottom: 20px; }
-                    .company-logo { max-height: 60px; max-width: 200px; margin-bottom: 10px; }
-                    .company-name { font-size: 24px; font-weight: bold; margin-bottom: 5px; }
-                    .company-address { font-size: 12px; color: #666; margin-bottom: 10px; }
-                    .report-title { font-size: 14px; margin-bottom: 15px; border-bottom: 2px solid #4f46e5; padding-bottom: 10px; }
-                    .filter-info { background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; }
-                    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
-                    th { background: #f1f5f9; padding: 12px; text-align: left; border-bottom: 2px solid #e2e8f0; }
-                    td { padding: 10px; border-bottom: 1px solid #eee; }
-                    .income { color: #10b981; font-weight: bold; }
-                    .expense { color: #ef4444; font-weight: bold; }
-                    .summary { margin-top: 30px; padding: 20px; background: #f8fafc; border-radius: 8px; }
-                </style>
-            </head>
-            <body>
-                <div class="company-header">
-                    ${settings.company?.logoData ? 
-                      `<img src="${settings.company.logoData}" alt="Company Logo" class="company-logo">` : 
-                      (settings.company?.logoUrl && settings.company.logoUrl.trim() !== '' ? 
-                       `<img src="${settings.company.logoUrl}" alt="Company Logo" class="company-logo">` : '')}
-                    <div class="company-name">${settings.company?.name || 'SHERKHALI GOVT. WOMEN'S COLLEGE'}</div>
-                    ${settings.company?.address && settings.company.address.trim() !== '' ? 
-                      `<div class="company-address">${settings.company.address}</div>` : ''}
-                </div>
-                
-                <div class="report-title">
-                    <strong>Filtered Transactions Report</strong><br>
-                    Generated on: ${new Date().toLocaleDateString()}
-                </div>
-                
-                <div class="filter-info">
-                    <h3>Filter Criteria</h3>
-                    <p><strong>Date Range:</strong> ${currentFilters.startDate || 'Any'} to ${currentFilters.endDate || 'Any'}</p>
-                    <p><strong>Amount Range:</strong> ${currentFilters.minAmount || 'Any'} to ${currentFilters.maxAmount || 'Any'}</p>
-                    <p><strong>Category:</strong> ${currentFilters.category === 'all' ? 'All Categories' : currentFilters.category}</p>
-                    <p><strong>Type:</strong> ${currentFilters.type === 'all' ? 'All Types' : currentFilters.type}</p>
-                </div>
-                
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Date</th>
-                            <th>Description</th>
-                            <th>Category</th>
-                            <th>Type</th>
-                            <th>Amount</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        ${filtered.map(t => `
-                            <tr>
-                                <td>${formatDate(t.date)}</td>
-                                <td>${t.description}</td>
-                                <td>${t.category}</td>
-                                <td>${t.type}</td>
-                                <td class="${t.type}">${t.type === 'income' ? '+' : '-'}${formatCurrency(t.amount)}</td>
-                            </tr>
-                        `).join('')}
-                    </tbody>
-                </table>
-                
-                <div class="summary">
-                    <h3>Filtered Summary</h3>
-                    <p><strong>Filtered Transactions:</strong> ${filtered.length} of ${transactions.length}</p>
-                    <p><strong>Total Filtered Amount:</strong> ${formatCurrency(filtered.reduce((sum, t) => sum + (t.type === 'income' ? t.amount : -t.amount), 0))}</p>
-                </div>
-                
-                <div style="margin-top: 40px; text-align: center; color: #666; font-size: 12px;">
-                    <p>${settings.company?.name || 'SHERKHALI GOVT. WOMEN'S COLLEGE'} - Confidential Financial Document</p>
-                    <p>Generated on ${new Date().toLocaleString()}</p>
-                </div>
-            </body>
-            </html>
-        `;
-        
-        const printWindow = window.open('', '_blank');
-        printWindow.document.write(printContent);
-        printWindow.document.close();
-        printWindow.focus();
-        printWindow.print();
-        printWindow.close();
-    }
-    
-    function printReport() {
-        const reportType = document.getElementById('report-type').value;
-        document.getElementById('print-report-type').textContent = 
-            reportType.charAt(0).toUpperCase() + reportType.slice(1) + ' Report';
-        
-        // Company info সেট আপ করুন
-        setupPrintHeader();
-        
-        // Direct print
-        window.print();
-    }
-    
-    function printCategories() {
-        // Company info সেট আপ করুন
-        setupPrintHeader();
-        
-        // Direct print
-        window.print();
-    }
-    
-    function printBudget() {
-        // Company info সেট আপ করুন
-        setupPrintHeader();
-        
-        // Direct print
-        window.print();
-    }
-    
-    function printChart() {
-        if (!financeChart) {
-            showNotification('No chart data available to print!', 'warning');
-            return;
-        }
-        
-        // Create a print-friendly version of the chart
-        const chartData = financeChart.data;
-        const chartLabels = chartData.labels;
-        const incomeData = chartData.datasets[0].data;
-        const expenseData = chartData.datasets[1].data;
-        
-        let printContent = `
-            <!DOCTYPE html>
-            <html>
-            <head>
-                <title>Monthly Chart Report - SHERKHALI GOVT. WOMEN'S COLLEGE</title>
-                <style>
-                    body { font-family: Arial, sans-serif; padding: 20px; }
-                    .company-header { text-align: center; margin-bottom: 20px; }
-                    .company-logo { max-height: 60px; max-width: 200px; margin-bottom: 10px; }
-                    .company-name { font-size: 24px; font-weight: bold; margin-bottom: 5px; }
-                    .company-address { font-size: 12px; color: #666; margin-bottom: 10px; }
-                    .report-title { font-size: 14px; margin-bottom: 15px; border-bottom: 2px solid #4f46e5; padding-bottom: 10px; }
-                    .chart-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
-                    .chart-table th { background: #f8fafc; padding: 12px; text-align: left; }
-                    .chart-table td { padding: 10px; border-bottom: 1px solid #eee; }
-                    .income-row { color: #10b981; }
-                    .expense-row { color: #ef4444; }
-                    .summary { margin-top: 30px; padding: 20px; background: #f8fafc; border-radius: 8px; }
-                </style>
-            </head>
-            <body>
-                <div class="company-header">
-                    ${settings.company?.logoData ? 
-                      `<img src="${settings.company.logoData}" alt="Company Logo" class="company-logo">` : 
-                      (settings.company?.logoUrl && settings.company.logoUrl.trim() !== '' ? 
-                       `<img src="${settings.company.logoUrl}" alt="Company Logo" class="company-logo">` : '')}
-                    <div class="company-name">${settings.company?.name || 'SHERKHALI GOVT. WOMEN'S COLLEGE'}</div>
-                    ${settings.company?.address && settings.company.address.trim() !== '' ? 
-                      `<div class="company-address">${settings.company.address}</div>` : ''}
-                </div>
-                
-                <div class="report-title">
-                    <strong>Monthly Financial Chart Report</strong><br>
-                    Generated on: ${new Date().toLocaleDateString()}<br>
-                    Chart Period: ${document.getElementById('chart-month').value}
-                </div>
-                
-                <h3>Daily Breakdown</h3>
-                <table class="chart-table">
-                    <thead>
-                        <tr>
-                            <th>Day</th>
-                            <th>Income</th>
-                            <th>Expense</th>
-                            <th>Net</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        ${chartLabels.map((day, index) => {
-                            const income = incomeData[index] || 0;
-                            const expense = expenseData[index] || 0;
-                            const net = income - expense;
-                            return `
-                                <tr>
-                                    <td>Day ${day}</td>
-                                    <td class="income-row">${formatCurrency(income)}</td>
-                                    <td class="expense-row">${formatCurrency(expense)}</td>
-                                    <td style="color: ${net >= 0 ? '#10b981' : '#ef4444'}; font-weight: bold;">
-                                        ${formatCurrency(net)}
-                                    </td>
-                                </tr>
-                            `;
-                        }).join('')}
-                    </tbody>
-                </table>
-                
-                <div class="summary">
-                    <h3>Monthly Summary</h3>
-                    <p><strong>Total Income:</strong> ${formatCurrency(incomeData.reduce((a, b) => a + b, 0))}</p>
-                    <p><strong>Total Expense:</strong> ${formatCurrency(expenseData.reduce((a, b) => a + b, 0))}</p>
-                    <p><strong>Net Balance:</strong> ${formatCurrency(incomeData.reduce((a, b) => a + b, 0) - expenseData.reduce((a, b) => a + b, 0))}</p>
-                </div>
-                
-                <div style="margin-top: 40px; text-align: center; color: #666; font-size: 12px;">
-                    <p>${settings.company?.name || 'SHERKHALI GOVT. WOMEN'S COLLEGE'} - Confidential Financial Document</p>
-                    <p>Generated on ${new Date().toLocaleString()}</p>
-                </div>
-            </body>
-            </html>
-        `;
-        
-        const printWindow = window.open('', '_blank');
-        printWindow.document.write(printContent);
-        printWindow.document.close();
-        printWindow.focus();
-        printWindow.print();
-        printWindow.close();
+        showNotification("Logo removed successfully!", "success");
     }
     
     // =================== UI MANAGEMENT ===================
-    
     function initUI() {
-        console.log('Initializing UI...');
+        console.log("Initializing UI...");
         
-        // Admin access check
-        checkAdminSession();
-        
-        // Company info লোড করুন
         loadCompanyInfo();
-        
-        // Populate category dropdowns
         populateCategoryDropdowns();
-        
-        // Update all UI components
         updateStats();
         updateRecentTransactions();
         updateAllTransactions();
         updateCategoriesView();
-        
-        // Set up event listeners
-        setupEventListeners();
-        
-        // Show initial notification
-        showNotification('SHERKHALI GOVT. WOMEN'S COLLEGE loaded successfully!', 'success');
-        
-        // Initialize chart
+        updateBudgetView();
         updateChart();
         
-        // Generate sample report
-        generateReport();
+        showNotification("Application loaded successfully!", "success");
     }
     
     function showView(viewName) {
-        console.log(`Showing view: ${viewName}`);
-        
-        // Hide all views
-        document.querySelectorAll('.view').forEach(view => {
-            view.classList.remove('active');
+        document.querySelectorAll(".view").forEach(view => {
+            view.classList.remove("active");
         });
         
-        // Update active nav item
-        document.querySelectorAll('.nav-item').forEach(item => {
-            item.classList.remove('active');
+        document.querySelectorAll(".nav-item").forEach(item => {
+            item.classList.remove("active");
         });
         
-        // Show selected view
         const viewElement = document.getElementById(`${viewName}-view`);
-        if (viewElement) {
-            viewElement.classList.add('active');
-        }
+        if (viewElement) viewElement.classList.add("active");
         
-        // Find and activate corresponding nav item
-        const navItems = document.querySelectorAll('.nav-item');
+        const navItems = document.querySelectorAll(".nav-item");
         navItems.forEach(item => {
             const text = item.textContent.toLowerCase();
-            if (text.includes(viewName.toLowerCase()) || 
-                (viewName === 'dashboard' && text.includes('dashboard'))) {
-                item.classList.add('active');
+            if (text.includes(viewName.toLowerCase())) {
+                item.classList.add("active");
             }
         });
         
         currentView = viewName;
         
-        // Update view-specific content
         switch(viewName) {
-            case 'dashboard':
-                updateChart();
-                break;
-            case 'reports':
-                updateReportsView();
-                break;
-            case 'budget':
-                updateBudgetView();
-                break;
-            case 'settings':
-                // Update session display when settings view is shown
-                updateSessionDisplay();
-                break;
+            case "dashboard": updateChart(); break;
+            case "reports": generateReport(); break;
+            case "budget": updateBudgetView(); break;
         }
     }
     
     function showAddTransaction() {
-        document.getElementById('add-transaction-form').style.display = 'block';
-        document.getElementById('tx-date').focus();
+        const form = document.getElementById("add-transaction-form");
+        if (form) {
+            form.style.display = "block";
+            const txDate = document.getElementById("tx-date");
+            if (txDate) txDate.focus();
+        }
     }
     
     function hideAddTransaction() {
-        document.getElementById('add-transaction-form').style.display = 'none';
+        const form = document.getElementById("add-transaction-form");
+        if (form) form.style.display = "none";
     }
     
     function showAddCategory() {
-        const categoryName = prompt('Enter new category name:');
+        const categoryName = prompt("Enter new category name:");
         if (categoryName && categoryName.trim()) {
             const name = categoryName.trim();
             if (!categories.includes(name)) {
@@ -3380,29 +2049,26 @@
                 saveAppData();
                 populateCategoryDropdowns();
                 updateCategoriesView();
-                showNotification(`Category "${name}" added successfully!`, 'success');
+                showNotification(`Category "${name}" added successfully!`, "success");
             } else {
-                showNotification('Category already exists!', 'error');
+                showNotification("Category already exists!", "error");
             }
         }
     }
     
-    // =================== TRANSACTION MANAGEMENT ===================
-    
+    // =================== TRANSACTIONS ===================
     function saveTransaction() {
-        const date = document.getElementById('tx-date').value;
-        const description = document.getElementById('tx-description').value.trim();
-        const category = document.getElementById('tx-category').value;
-        const amount = parseFloat(document.getElementById('tx-amount').value);
-        const type = document.getElementById('tx-type').value;
+        const date = document.getElementById("tx-date").value;
+        const description = document.getElementById("tx-description").value.trim();
+        const category = document.getElementById("tx-category").value;
+        const amount = parseFloat(document.getElementById("tx-amount").value);
+        const type = document.getElementById("tx-type").value;
         
-        // Validation
         if (!date || !description || !category || isNaN(amount) || amount <= 0) {
-            showNotification('Please fill all fields with valid data!', 'error');
+            showNotification("Please fill all fields with valid data!", "error");
             return;
         }
         
-        // Create new transaction
         const transaction = {
             id: Date.now() + Math.floor(Math.random() * 1000),
             date: date,
@@ -3413,116 +2079,91 @@
             createdAt: new Date().toISOString()
         };
         
-        // Add to transactions array
-        transactions.unshift(transaction); // Add to beginning
-        
-        // Save data
+        transactions.unshift(transaction);
         saveAppData();
         
-        // Update UI
         updateStats();
         updateRecentTransactions();
         updateAllTransactions();
         updateChart();
         
-        // Reset form
-        document.getElementById('tx-description').value = '';
-        document.getElementById('tx-amount').value = '';
-        document.getElementById('tx-date').value = new Date().toISOString().split('T')[0];
-        
-        // Hide form
+        document.getElementById("tx-description").value = "";
+        document.getElementById("tx-amount").value = "";
         hideAddTransaction();
-        
-        // Show success message
-        showNotification('Transaction saved successfully!', 'success');
+        showNotification("Transaction saved successfully!", "success");
     }
     
     function editTransaction(id) {
         const transaction = transactions.find(t => t.id === id);
         if (!transaction) {
-            showNotification('Transaction not found!', 'error');
+            showNotification("Transaction not found!", "error");
             return;
         }
         
-        // Populate edit form
-        document.getElementById('edit-date').value = transaction.date;
-        document.getElementById('edit-description').value = transaction.description;
-        document.getElementById('edit-category').value = transaction.category;
-        document.getElementById('edit-amount').value = transaction.amount;
-        document.getElementById('edit-type').value = transaction.type;
+        const editDate = document.getElementById("edit-date");
+        const editDesc = document.getElementById("edit-description");
+        const editCat = document.getElementById("edit-category");
+        const editAmount = document.getElementById("edit-amount");
+        const editType = document.getElementById("edit-type");
         
-        // Show modal
-        document.getElementById('edit-modal').classList.add('active');
+        if (editDate) editDate.value = transaction.date;
+        if (editDesc) editDesc.value = transaction.description;
+        if (editCat) editCat.value = transaction.category;
+        if (editAmount) editAmount.value = transaction.amount;
+        if (editType) editType.value = transaction.type;
         
-        // Remove previous event listener
-        const editForm = document.getElementById('edit-form');
+        const modal = document.getElementById("edit-modal");
+        if (modal) modal.classList.add("active");
+        
+        const editForm = document.getElementById("edit-form");
         const newEditForm = editForm.cloneNode(true);
-        editForm.parentNode.replaceChild(newEditForm, editForm);
+        if (editForm.parentNode) {
+            editForm.parentNode.replaceChild(newEditForm, editForm);
+        }
         
-        // Set new form submit handler
-        document.getElementById('edit-form').onsubmit = function(e) {
+        document.getElementById("edit-form").onsubmit = function(e) {
             e.preventDefault();
             
-            // Update transaction
-            transaction.date = document.getElementById('edit-date').value;
-            transaction.description = document.getElementById('edit-description').value;
-            transaction.category = document.getElementById('edit-category').value;
-            transaction.amount = parseFloat(document.getElementById('edit-amount').value);
-            transaction.type = document.getElementById('edit-type').value;
-            transaction.updatedAt = new Date().toISOString();
+            transaction.date = document.getElementById("edit-date").value;
+            transaction.description = document.getElementById("edit-description").value;
+            transaction.category = document.getElementById("edit-category").value;
+            transaction.amount = parseFloat(document.getElementById("edit-amount").value);
+            transaction.type = document.getElementById("edit-type").value;
             
-            // Save data
             saveAppData();
-            
-            // Update UI
             updateStats();
             updateRecentTransactions();
             updateAllTransactions();
             updateChart();
-            
-            // Close modal
             closeEditModal();
-            
-            // Show success message
-            showNotification('Transaction updated successfully!', 'success');
+            showNotification("Transaction updated successfully!", "success");
         };
     }
     
     function deleteTransaction(id) {
-        if (!confirm('Are you sure you want to delete this transaction?')) {
-            return;
-        }
+        if (!confirm("Are you sure you want to delete this transaction?")) return;
         
-        // Remove transaction
         transactions = transactions.filter(t => t.id !== id);
-        
-        // Save data
         saveAppData();
-        
-        // Update UI
         updateStats();
         updateRecentTransactions();
         updateAllTransactions();
         updateChart();
-        
-        // Show success message
-        showNotification('Transaction deleted successfully!', 'success');
+        showNotification("Transaction deleted successfully!", "success");
     }
     
     function closeEditModal() {
-        document.getElementById('edit-modal').classList.remove('active');
+        const modal = document.getElementById("edit-modal");
+        if (modal) modal.classList.remove("active");
     }
     
-    // =================== FILTERING & PAGINATION ===================
-    
+    // =================== FILTERS ===================
     function applyFilters() {
         currentFilters = {
-            startDate: document.getElementById('filter-start-date').value,
-            endDate: document.getElementById('filter-end-date').value,
-            minAmount: document.getElementById('filter-min-amount').value,
-            maxAmount: document.getElementById('filter-max-amount').value,
-            category: document.getElementById('filter-category').value,
-            type: document.getElementById('filter-type').value
+            startDate: document.getElementById("filter-start-date").value,
+            endDate: document.getElementById("filter-end-date").value,
+            category: document.getElementById("filter-category").value,
+            type: document.getElementById("filter-type").value
         };
         
         currentPage = 1;
@@ -3530,13 +2171,16 @@
     }
     
     function clearFilters() {
-        const today = new Date().toISOString().split('T')[0];
-        document.getElementById('filter-start-date').value = today;
-        document.getElementById('filter-end-date').value = today;
-        document.getElementById('filter-min-amount').value = '';
-        document.getElementById('filter-max-amount').value = '';
-        document.getElementById('filter-category').value = 'all';
-        document.getElementById('filter-type').value = 'all';
+        const today = new Date().toISOString().split("T")[0];
+        const filterStart = document.getElementById("filter-start-date");
+        const filterEnd = document.getElementById("filter-end-date");
+        const filterCat = document.getElementById("filter-category");
+        const filterType = document.getElementById("filter-type");
+        
+        if (filterStart) filterStart.value = today;
+        if (filterEnd) filterEnd.value = today;
+        if (filterCat) filterCat.value = "all";
+        if (filterType) filterType.value = "all";
         
         currentFilters = {};
         currentPage = 1;
@@ -3546,28 +2190,16 @@
     function getFilteredTransactions() {
         let filtered = [...transactions];
         
-        // Apply filters
         if (currentFilters.startDate) {
             filtered = filtered.filter(t => t.date >= currentFilters.startDate);
         }
-        
         if (currentFilters.endDate) {
             filtered = filtered.filter(t => t.date <= currentFilters.endDate);
         }
-        
-        if (currentFilters.minAmount) {
-            filtered = filtered.filter(t => t.amount >= parseFloat(currentFilters.minAmount));
-        }
-        
-        if (currentFilters.maxAmount) {
-            filtered = filtered.filter(t => t.amount <= parseFloat(currentFilters.maxAmount));
-        }
-        
-        if (currentFilters.category && currentFilters.category !== 'all') {
+        if (currentFilters.category && currentFilters.category !== "all") {
             filtered = filtered.filter(t => t.category === currentFilters.category);
         }
-        
-        if (currentFilters.type && currentFilters.type !== 'all') {
+        if (currentFilters.type && currentFilters.type !== "all") {
             filtered = filtered.filter(t => t.type === currentFilters.type);
         }
         
@@ -3576,7 +2208,7 @@
     
     function changePage(direction) {
         const filtered = getFilteredTransactions();
-        const totalPages = Math.ceil(filtered.length / itemsPerPage);
+        const totalPages = Math.ceil(filtered.length / itemsPerPage) || 1;
         
         currentPage += direction;
         if (currentPage < 1) currentPage = 1;
@@ -3586,59 +2218,42 @@
     }
     
     // =================== UI UPDATES ===================
-    
     function updateStats() {
-        // Calculate totals
         const totalIncome = transactions
-            .filter(t => t.type === 'income')
+            .filter(t => t.type === "income")
             .reduce((sum, t) => sum + t.amount, 0);
             
         const totalExpense = transactions
-            .filter(t => t.type === 'expense')
+            .filter(t => t.type === "expense")
             .reduce((sum, t) => sum + t.amount, 0);
             
         const totalBalance = totalIncome - totalExpense;
         
-        // This month calculations
-        const currentMonth = new Date().toISOString().slice(0, 7);
-        const monthIncome = transactions
-            .filter(t => t.type === 'income' && t.date.startsWith(currentMonth))
-            .reduce((sum, t) => sum + t.amount, 0);
-            
-        const monthExpense = transactions
-            .filter(t => t.type === 'expense' && t.date.startsWith(currentMonth))
-            .reduce((sum, t) => sum + t.amount, 0);
+        const balanceEl = document.getElementById("total-balance");
+        const incomeEl = document.getElementById("total-income");
+        const expenseEl = document.getElementById("total-expense");
+        const txCountEl = document.getElementById("total-transactions");
+        const balanceTrendEl = document.getElementById("balance-trend");
         
-        // Update display
-        document.getElementById('total-balance').textContent = formatCurrency(totalBalance);
-        document.getElementById('total-income').textContent = formatCurrency(totalIncome);
-        document.getElementById('total-expense').textContent = formatCurrency(totalExpense);
-        document.getElementById('total-transactions').textContent = transactions.length;
+        if (balanceEl) balanceEl.textContent = formatCurrency(totalBalance);
+        if (incomeEl) incomeEl.textContent = formatCurrency(totalIncome);
+        if (expenseEl) expenseEl.textContent = formatCurrency(totalExpense);
+        if (txCountEl) txCountEl.textContent = transactions.length;
         
-        // Update trends
-        const balanceTrend = totalIncome > 0 ? ((totalBalance / totalIncome) * 100).toFixed(1) : 0;
-        const incomeTrend = totalIncome > 0 ? '5.2' : '0.0';
-        const expenseTrend = totalExpense > 0 ? '3.8' : '0.0';
-        
-        document.getElementById('balance-trend').innerHTML = `
-            <i class="fas fa-arrow-${totalBalance >= 0 ? 'up' : 'down'}"></i>
-            <span>${balanceTrend}%</span>
-        `;
-        
-        document.getElementById('income-trend').innerHTML = `
-            <i class="fas fa-arrow-up"></i>
-            <span>${incomeTrend}%</span>
-        `;
-        
-        document.getElementById('expense-trend').innerHTML = `
-            <i class="fas fa-arrow-down"></i>
-            <span>${expenseTrend}%</span>
-        `;
+        if (balanceTrendEl) {
+            const balanceTrend = totalIncome > 0 ? ((totalBalance / totalIncome) * 100).toFixed(1) : 0;
+            balanceTrendEl.innerHTML = `
+                <i class="fas fa-arrow-${totalBalance >= 0 ? "up" : "down"}"></i>
+                <span>${balanceTrend}%</span>
+            `;
+        }
     }
     
     function updateRecentTransactions() {
-        const recent = transactions.slice(0, 10); // Get first 10 (most recent)
-        const tbody = document.getElementById('recent-transactions-body');
+        const recent = transactions.slice(0, 10);
+        const tbody = document.getElementById("recent-transactions-body");
+        
+        if (!tbody) return;
         
         if (recent.length === 0) {
             tbody.innerHTML = `
@@ -3655,16 +2270,16 @@
         tbody.innerHTML = recent.map(transaction => `
             <tr>
                 <td>${formatDate(transaction.date)}</td>
-                <td>${transaction.description}</td>
-                <td>${transaction.category}</td>
+                <td>${escapeHtml(transaction.description)}</td>
+                <td>${escapeHtml(transaction.category)}</td>
                 <td>
-                    <span class="tag ${transaction.type === 'income' ? 'tag-income' : 'tag-expense'}">
-                        <i class="fas fa-${transaction.type === 'income' ? 'arrow-down' : 'arrow-up'}"></i>
+                    <span class="tag ${transaction.type === "income" ? "tag-income" : "tag-expense"}">
+                        <i class="fas fa-${transaction.type === "income" ? "arrow-down" : "arrow-up"}"></i>
                         ${transaction.type}
                     </span>
                 </td>
                 <td class="amount-cell ${transaction.type}">
-                    ${transaction.type === 'income' ? '+' : '-'}${formatCurrency(transaction.amount)}
+                    ${transaction.type === "income" ? "+" : "-"}${formatCurrency(transaction.amount)}
                 </td>
                 <td class="no-print">
                     <div class="action-buttons">
@@ -3677,7 +2292,7 @@
                     </div>
                 </td>
             </tr>
-        `).join('');
+        `).join("");
     }
     
     function updateAllTransactions() {
@@ -3686,7 +2301,9 @@
         const endIndex = startIndex + itemsPerPage;
         const pageItems = filtered.slice(startIndex, endIndex);
         
-        const tbody = document.getElementById('all-transactions-body');
+        const tbody = document.getElementById("all-transactions-body");
+        
+        if (!tbody) return;
         
         if (pageItems.length === 0) {
             tbody.innerHTML = `
@@ -3703,16 +2320,16 @@
         tbody.innerHTML = pageItems.map(transaction => `
             <tr>
                 <td>${formatDate(transaction.date)}</td>
-                <td>${transaction.description}</td>
-                <td>${transaction.category}</td>
+                <td>${escapeHtml(transaction.description)}</td>
+                <td>${escapeHtml(transaction.category)}</td>
                 <td>
-                    <span class="tag ${transaction.type === 'income' ? 'tag-income' : 'tag-expense'}">
-                        <i class="fas fa-${transaction.type === 'income' ? 'arrow-down' : 'arrow-up'}"></i>
+                    <span class="tag ${transaction.type === "income" ? "tag-income" : "tag-expense"}">
+                        <i class="fas fa-${transaction.type === "income" ? "arrow-down" : "arrow-up"}"></i>
                         ${transaction.type}
                     </span>
                 </td>
                 <td class="amount-cell ${transaction.type}">
-                    ${transaction.type === 'income' ? '+' : '-'}${formatCurrency(transaction.amount)}
+                    ${transaction.type === "income" ? "+" : "-"}${formatCurrency(transaction.amount)}
                 </td>
                 <td class="no-print">
                     <div class="action-buttons">
@@ -3725,19 +2342,24 @@
                     </div>
                 </td>
             </tr>
-        `).join('');
+        `).join("");
         
-        // Update pagination info
-        document.getElementById('current-page').textContent = currentPage;
+        const totalPages = Math.ceil(filtered.length / itemsPerPage) || 1;
+        const currentPageEl = document.getElementById("current-page");
+        const prevPageBtn = document.getElementById("prev-page");
+        const nextPageBtn = document.getElementById("next-page");
+        const pagination = document.getElementById("pagination");
         
-        // Update pagination buttons
-        const totalPages = Math.ceil(filtered.length / itemsPerPage);
-        const paginationDiv = document.getElementById('pagination');
-        paginationDiv.style.display = totalPages > 1 ? 'flex' : 'none';
+        if (currentPageEl) currentPageEl.textContent = currentPage;
+        if (prevPageBtn) prevPageBtn.disabled = currentPage === 1;
+        if (nextPageBtn) nextPageBtn.disabled = currentPage === totalPages || totalPages === 0;
+        if (pagination) pagination.style.display = totalPages > 1 ? "flex" : "none";
     }
     
     function updateCategoriesView() {
-        const container = document.getElementById('categories-list');
+        const container = document.getElementById("categories-list");
+        
+        if (!container) return;
         
         if (categories.length === 0) {
             container.innerHTML = `
@@ -3750,12 +2372,11 @@
             return;
         }
         
-        // Calculate category stats
         const categoryStats = {};
         categories.forEach(cat => {
             const catTransactions = transactions.filter(t => t.category === cat);
-            const income = catTransactions.filter(t => t.type === 'income').reduce((sum, t) => sum + t.amount, 0);
-            const expense = catTransactions.filter(t => t.type === 'expense').reduce((sum, t) => sum + t.amount, 0);
+            const income = catTransactions.filter(t => t.type === "income").reduce((sum, t) => sum + t.amount, 0);
+            const expense = catTransactions.filter(t => t.type === "expense").reduce((sum, t) => sum + t.amount, 0);
             const total = income - expense;
             
             categoryStats[cat] = {
@@ -3782,20 +2403,20 @@
                     <tbody>
                         ${categories.map(cat => `
                             <tr>
-                                <td><strong>${cat}</strong></td>
+                                <td><strong>${escapeHtml(cat)}</strong></td>
                                 <td>${categoryStats[cat]?.count || 0}</td>
                                 <td style="color: #10b981;">${formatCurrency(categoryStats[cat]?.income || 0)}</td>
                                 <td style="color: #ef4444;">${formatCurrency(categoryStats[cat]?.expense || 0)}</td>
-                                <td style="color: ${(categoryStats[cat]?.total || 0) >= 0 ? '#10b981' : '#ef4444'};">
+                                <td style="color: ${(categoryStats[cat]?.total || 0) >= 0 ? "#10b981" : "#ef4444"};">
                                     ${formatCurrency(categoryStats[cat]?.total || 0)}
                                 </td>
                                 <td class="no-print">
-                                    <button class="action-btn delete-btn" onclick="deleteCategory('${cat}')" title="Delete">
+                                    <button class="action-btn delete-btn" onclick="deleteCategory('${escapeHtml(cat)}')" title="Delete">
                                         <i class="fas fa-trash"></i>
                                     </button>
                                 </td>
                             </tr>
-                        `).join('')}
+                        `).join("")}
                     </tbody>
                 </table>
             </div>
@@ -3807,56 +2428,40 @@
             return;
         }
         
-        // Update transactions with this category
         transactions.forEach(t => {
             if (t.category === categoryName) {
-                t.category = 'Other';
+                t.category = "Other";
             }
         });
         
-        // Remove category from list
         categories = categories.filter(cat => cat !== categoryName);
-        
-        // Save data
         saveAppData();
-        
-        // Update UI
-        updateCategoriesView();
         populateCategoryDropdowns();
+        updateCategoriesView();
         updateAllTransactions();
         updateRecentTransactions();
         updateChart();
-        
-        showNotification(`Category "${categoryName}" deleted successfully!`, 'success');
+        showNotification(`Category "${categoryName}" deleted successfully!`, "success");
     }
     
-    // =================== CHART FUNCTIONS ===================
-    
+    // =================== CHART ===================
     function updateChart() {
-        const ctx = document.getElementById('finance-chart');
-        if (!ctx) {
-            console.error('Chart canvas not found!');
-            return;
-        }
+        const ctx = document.getElementById("finance-chart");
+        if (!ctx) return;
         
-        // Destroy previous chart if exists
-        if (financeChart) {
-            financeChart.destroy();
-        }
+        if (financeChart) financeChart.destroy();
         
-        // Get current month data
         const currentMonth = new Date().toISOString().slice(0, 7);
         const monthTransactions = transactions.filter(t => t.date.startsWith(currentMonth));
         
-        // Group by day
         const daysInMonth = new Date(new Date().getFullYear(), new Date().getMonth() + 1, 0).getDate();
         const dailyIncome = new Array(daysInMonth).fill(0);
         const dailyExpense = new Array(daysInMonth).fill(0);
         
         monthTransactions.forEach(t => {
-            const day = parseInt(t.date.split('-')[2]) - 1;
+            const day = parseInt(t.date.split("-")[2]) - 1;
             if (day >= 0 && day < daysInMonth) {
-                if (t.type === 'income') {
+                if (t.type === "income") {
                     dailyIncome[day] += t.amount;
                 } else {
                     dailyExpense[day] += t.amount;
@@ -3864,28 +2469,26 @@
             }
         });
         
-        // Create labels (1 to daysInMonth)
         const labels = Array.from({length: daysInMonth}, (_, i) => i + 1);
         
-        // Create chart
         financeChart = new Chart(ctx, {
-            type: 'line',
+            type: "line",
             data: {
                 labels: labels,
                 datasets: [
                     {
-                        label: 'Income',
+                        label: "Income",
                         data: dailyIncome,
-                        borderColor: '#10b981',
-                        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                        borderColor: "#10b981",
+                        backgroundColor: "rgba(16, 185, 129, 0.1)",
                         tension: 0.4,
                         fill: true
                     },
                     {
-                        label: 'Expense',
+                        label: "Expense",
                         data: dailyExpense,
-                        borderColor: '#ef4444',
-                        backgroundColor: 'rgba(239, 68, 68, 0.1)',
+                        borderColor: "#ef4444",
+                        backgroundColor: "rgba(239, 68, 68, 0.1)",
                         tension: 0.4,
                         fill: true
                     }
@@ -3895,9 +2498,7 @@
                 responsive: true,
                 maintainAspectRatio: false,
                 plugins: {
-                    legend: {
-                        position: 'top',
-                    }
+                    legend: { position: "top" }
                 },
                 scales: {
                     y: {
@@ -3913,225 +2514,155 @@
         });
     }
     
-    // =================== UTILITY FUNCTIONS ===================
-    
+    // =================== UTILITIES ===================
     function formatCurrency(amount) {
         const symbols = {
-            'USD': '$',
-            'EUR': '€',
-            'GBP': '£',
-            'BDT': '৳',
-            'INR': '₹'
+            "USD": "$",
+            "EUR": "€",
+            "GBP": "£",
+            "BDT": "৳",
+            "INR": "₹"
         };
         
-        const symbol = symbols[settings.currency] || '$';
-        const formatted = Math.abs(amount).toFixed(2).replace(/\d(?=(\d{3})+\.)/g, '$&,');
+        const symbol = symbols[settings.currency] || "$";
+        const formatted = Math.abs(amount).toFixed(2).replace(/\d(?=(\d{3})+\.)/g, "$&,");
         return `${symbol}${formatted}`;
     }
     
     function formatDate(dateString) {
-        if (!dateString) return '';
+        if (!dateString) return "";
         
         const date = new Date(dateString);
         if (isNaN(date.getTime())) return dateString;
         
-        const format = settings.dateFormat || 'YYYY-MM-DD';
+        const format = settings.dateFormat || "YYYY-MM-DD";
         const year = date.getFullYear();
-        const month = String(date.getMonth() + 1).padStart(2, '0');
-        const day = String(date.getDate()).padStart(2, '0');
+        const month = String(date.getMonth() + 1).padStart(2, "0");
+        const day = String(date.getDate()).padStart(2, "0");
         
         switch(format) {
-            case 'MM/DD/YYYY': return `${month}/${day}/${year}`;
-            case 'DD/MM/YYYY': return `${day}/${month}/${year}`;
+            case "MM/DD/YYYY": return `${month}/${day}/${year}`;
+            case "DD/MM/YYYY": return `${day}/${month}/${year}`;
             default: return `${year}-${month}-${day}`;
         }
     }
     
-    function populateCategoryDropdowns() {
-        const catOptions = categories.map(cat => `<option value="${cat}">${cat}</option>`).join('');
-        
-        // Update all dropdowns
-        const dropdownIds = ['tx-category', 'edit-category', 'filter-category'];
-        
-        dropdownIds.forEach(id => {
-            const select = document.getElementById(id);
-            if (select) {
-                if (id === 'filter-category') {
-                    select.innerHTML = '<option value="all">All Categories</option>' + catOptions;
-                } else {
-                    select.innerHTML = catOptions;
-                }
-            }
-        });
+    function escapeHtml(text) {
+        const div = document.createElement("div");
+        div.textContent = text;
+        return div.innerHTML;
     }
     
-    function showNotification(message, type = 'info') {
-        const container = document.getElementById('notification-container');
+    function populateCategoryDropdowns() {
+        const catOptions = categories.map(cat => `<option value="${escapeHtml(cat)}">${escapeHtml(cat)}</option>`).join("");
+        
+        const txCat = document.getElementById("tx-category");
+        const editCat = document.getElementById("edit-category");
+        const filterCat = document.getElementById("filter-category");
+        
+        if (txCat) txCat.innerHTML = catOptions;
+        if (editCat) editCat.innerHTML = catOptions;
+        if (filterCat) filterCat.innerHTML = '<option value="all">All Categories</option>' + catOptions;
+    }
+    
+    function showNotification(message, type = "info") {
+        const container = document.getElementById("notification-container");
         if (!container) {
             console.log(`Notification (${type}): ${message}`);
             return;
         }
         
-        const notification = document.createElement('div');
+        const notification = document.createElement("div");
         notification.className = `notification ${type}`;
+        
+        let icon = "info-circle";
+        if (type === "success") icon = "check-circle";
+        if (type === "error") icon = "exclamation-circle";
+        if (type === "warning") icon = "exclamation-triangle";
+        
         notification.innerHTML = `
-            <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}"></i>
+            <i class="fas fa-${icon}"></i>
             <span>${message}</span>
         `;
         
         container.appendChild(notification);
+        setTimeout(() => notification.classList.add("show"), 100);
         
-        // Show notification
-        setTimeout(() => notification.classList.add('show'), 100);
-        
-        // Remove after 5 seconds
         setTimeout(() => {
-            notification.classList.remove('show');
+            notification.classList.remove("show");
             setTimeout(() => {
-                if (notification.parentNode) {
-                    notification.parentNode.removeChild(notification);
-                }
+                if (notification.parentNode) notification.parentNode.removeChild(notification);
             }, 300);
         }, 5000);
     }
     
     function hideLoader() {
-        const loader = document.getElementById('app-loader');
-        if (loader) {
-            loader.classList.add('hidden');
-        }
+        const loader = document.getElementById("app-loader");
+        if (loader) loader.classList.add("hidden");
     }
     
-    // =================== SETTINGS FUNCTIONS ===================
-    
+    // =================== SETTINGS ===================
     function applySettings() {
-        // Apply currency
-        const currencySelect = document.getElementById('currency-setting');
-        if (currencySelect) {
-            currencySelect.value = settings.currency || 'USD';
+        const currencySelect = document.getElementById("currency-setting");
+        const dateFormatSelect = document.getElementById("date-format-setting");
+        const themeSelect = document.getElementById("theme-setting");
+        const autoBackupCheckbox = document.getElementById("auto-backup");
+        
+        if (currencySelect) currencySelect.value = settings.currency || "USD";
+        if (dateFormatSelect) dateFormatSelect.value = settings.dateFormat || "YYYY-MM-DD";
+        if (themeSelect) themeSelect.value = settings.theme || "light";
+        if (autoBackupCheckbox) autoBackupCheckbox.checked = settings.autoBackup || false;
+        
+        if (settings.theme === "dark") {
+            document.body.classList.add("dark-theme");
+        } else {
+            document.body.classList.remove("dark-theme");
         }
         
-        // Apply date format
-        const dateFormatSelect = document.getElementById('date-format-setting');
-        if (dateFormatSelect) {
-            dateFormatSelect.value = settings.dateFormat || 'YYYY-MM-DD';
-        }
-        
-        // Apply theme
-        const themeSelect = document.getElementById('theme-setting');
-        if (themeSelect) {
-            themeSelect.value = settings.theme || 'light';
-            if (settings.theme === 'dark') {
-                document.body.classList.add('dark-theme');
-            }
-        }
-        
-        // Apply auto-backup
-        const autoBackupCheckbox = document.getElementById('auto-backup');
-        if (autoBackupCheckbox) {
-            autoBackupCheckbox.checked = settings.autoBackup || false;
-        }
-        
-        // Apply PIN code
-        const pinCodeInput = document.getElementById('pin-code');
-        if (pinCodeInput) {
-            pinCodeInput.value = '';
-        }
-        
-        // Apply company info
         loadCompanyInfo();
     }
     
     function saveSettings() {
-        if (!isAdmin) {
-            showNotification('Admin access required to save settings', 'error');
-            return;
-        }
-        
-        const currencySelect = document.getElementById('currency-setting');
-        const dateFormatSelect = document.getElementById('date-format-setting');
-        const themeSelect = document.getElementById('theme-setting');
-        const pinCodeInput = document.getElementById('pin-code');
+        const currencySelect = document.getElementById("currency-setting");
+        const dateFormatSelect = document.getElementById("date-format-setting");
+        const themeSelect = document.getElementById("theme-setting");
         
         if (currencySelect) settings.currency = currencySelect.value;
         if (dateFormatSelect) settings.dateFormat = dateFormatSelect.value;
         if (themeSelect) settings.theme = themeSelect.value;
         
-        // Update PIN if provided
-        if (pinCodeInput && pinCodeInput.value.trim() !== '') {
-            const newPin = pinCodeInput.value.trim();
-            if (newPin.length >= 4 && newPin.length <= 6) {
-                settings.adminPIN = newPin;
-                adminPIN = newPin;
-                showNotification('PIN updated successfully', 'success');
-            } else {
-                showNotification('PIN must be 4-6 digits', 'error');
-                return;
-            }
-        }
-        
-        // Clear PIN input
-        pinCodeInput.value = '';
-        
-        // Apply theme
-        if (settings.theme === 'dark') {
-            document.body.classList.add('dark-theme');
+        if (settings.theme === "dark") {
+            document.body.classList.add("dark-theme");
         } else {
-            document.body.classList.remove('dark-theme');
+            document.body.classList.remove("dark-theme");
         }
         
-        // Save settings
         saveAppData();
-        
-        showNotification('Settings saved successfully!', 'success');
+        showNotification("Settings saved successfully!", "success");
     }
     
     function resetSettings() {
-        if (!isAdmin) {
-            showNotification('Admin access required to reset settings', 'error');
-            return;
-        }
+        if (!confirm("Reset all settings to defaults?")) return;
         
-        if (!confirm('Reset all settings to defaults?')) {
-            return;
-        }
-        
-        settings = {
-            currency: 'USD',
-            dateFormat: 'YYYY-MM-DD',
-            theme: 'light',
-            autoBackup: false,
-            adminPIN: adminPIN, // Keep current admin PIN
-            company: {
-                name: 'SHERKHALI GOVT. WOMEN'S COLLEGE',
-                address: '',
-                logoUrl: '',
-                logoData: null,
-                tagline: 'Track & Manage Your Finances'
-            }
-        };
+        settings.currency = "USD";
+        settings.dateFormat = "YYYY-MM-DD";
+        settings.theme = "light";
         
         applySettings();
         saveAppData();
-        
-        showNotification('Settings reset to defaults!', 'success');
+        showNotification("Settings reset to defaults!", "success");
     }
     
     function toggleAutoBackup() {
-        const autoBackupCheckbox = document.getElementById('auto-backup');
+        const autoBackupCheckbox = document.getElementById("auto-backup");
         if (autoBackupCheckbox) {
             settings.autoBackup = autoBackupCheckbox.checked;
             saveAppData();
-            
-            showNotification(
-                `Auto-backup ${settings.autoBackup ? 'enabled' : 'disabled'}!`,
-                'info'
-            );
+            showNotification(`Auto-backup ${settings.autoBackup ? "enabled" : "disabled"}!`, "info");
         }
     }
     
-    // =================== BACKUP & EXPORT FUNCTIONS ===================
-    
+    // =================== BACKUP ===================
     function createBackup() {
         const backupData = {
             transactions: transactions,
@@ -4141,9 +2672,9 @@
             exportDate: new Date().toISOString()
         };
         
-        const blob = new Blob([JSON.stringify(backupData, null, 2)], { type: 'application/json' });
+        const blob = new Blob([JSON.stringify(backupData, null, 2)], { type: "application/json" });
         const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
+        const a = document.createElement("a");
         a.href = url;
         a.download = `finance_backup_${new Date().toISOString().slice(0, 10)}.json`;
         document.body.appendChild(a);
@@ -4151,11 +2682,10 @@
         document.body.removeChild(a);
         URL.revokeObjectURL(url);
         
-        showNotification('Backup created successfully!', 'success');
+        showNotification("Backup created successfully!", "success");
     }
     
     function createAutoBackup() {
-        // Auto-backup without download prompt
         const backupData = {
             transactions: transactions,
             categories: categories,
@@ -4171,38 +2701,26 @@
         const file = event.target.files[0];
         if (!file) return;
         
-        if (!confirm('Restoring backup will replace all current data. Continue?')) {
-            return;
-        }
+        if (!confirm("Restoring backup will replace all current data. Continue?")) return;
         
         const reader = new FileReader();
         reader.onload = function(e) {
             try {
                 const backupData = JSON.parse(e.target.result);
                 
-                // Validate backup data
                 if (!backupData.transactions || !backupData.categories) {
-                    throw new Error('Invalid backup file');
+                    throw new Error("Invalid backup file");
                 }
                 
-                // Restore data
                 transactions = backupData.transactions;
                 categories = backupData.categories;
                 if (backupData.settings) {
                     settings = backupData.settings;
-                    adminPIN = settings.adminPIN || '';
                 }
                 
-                // Save restored data
                 saveAppData();
-                
-                // Apply settings
                 applySettings();
                 
-                // Check admin session
-                checkAdminSession();
-                
-                // Update UI
                 updateStats();
                 updateRecentTransactions();
                 updateAllTransactions();
@@ -4211,11 +2729,11 @@
                 updateChart();
                 generateReport();
                 
-                showNotification('Backup restored successfully!', 'success');
+                showNotification("Backup restored successfully!", "success");
                 
             } catch (error) {
-                console.error('Restore error:', error);
-                showNotification('Error restoring backup!', 'error');
+                console.error("Restore error:", error);
+                showNotification("Error restoring backup!", "error");
             }
         };
         reader.readAsText(file);
@@ -4223,12 +2741,11 @@
     
     function exportData() {
         if (transactions.length === 0) {
-            showNotification('No data to export!', 'warning');
+            showNotification("No data to export!", "warning");
             return;
         }
         
-        // CSV format
-        const headers = ['Date', 'Description', 'Category', 'Type', 'Amount'];
+        const headers = ["Date", "Description", "Category", "Type", "Amount"];
         const csvRows = transactions.map(t => [
             t.date,
             `"${t.description.replace(/"/g, '""')}"`,
@@ -4238,209 +2755,48 @@
         ]);
         
         const csvContent = [
-            headers.join(','),
-            ...csvRows.map(row => row.join(','))
-        ].join('\n');
+            headers.join(","),
+            ...csvRows.map(row => row.join(","))
+        ].join("\n");
         
-        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
         const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
+        const a = document.createElement("a");
         a.href = url;
         a.download = `transactions_${new Date().toISOString().slice(0, 10)}.csv`;
         a.click();
         URL.revokeObjectURL(url);
         
-        showNotification('Data exported to CSV!', 'success');
+        showNotification("Data exported to CSV!", "success");
     }
     
-    // =================== REPORTS FUNCTIONS ===================
-    
-    function updateReportsView() {
-        const reportType = document.getElementById('report-type').value;
-        generateReport(reportType);
-    }
-    
-    function generateReport(type = 'monthly') {
-        const container = document.getElementById('report-content');
+    // =================== REPORTS ===================
+    function generateReport() {
+        const typeSelect = document.getElementById("report-type");
+        if (!typeSelect) return;
+        
+        const type = typeSelect.value;
+        const container = document.getElementById("report-content");
+        
+        if (!container) return;
         
         switch(type) {
-            case 'monthly':
-                generateMonthlyReport(container);
-                break;
-            case 'category':
-                generateCategoryReport(container);
-                break;
-            case 'yearly':
-                generateYearlyReport(container);
-                break;
+            case "monthly": generateMonthlyReport(container); break;
+            case "category": generateCategoryReport(container); break;
+            case "yearly": generateYearlyReport(container); break;
         }
         
-        showNotification(`${type} report generated!`, 'info');
-    }
-    
-    function downloadReport() {
-        const reportType = document.getElementById('report-type').value;
-        
-        if (transactions.length === 0) {
-            showNotification('No transactions available for report!', 'warning');
-            return;
-        }
-        
-        switch(reportType) {
-            case 'monthly':
-                downloadMonthlyReport();
-                break;
-            case 'category':
-                downloadCategoryReport();
-                break;
-            case 'yearly':
-                downloadYearlyReport();
-                break;
-            default:
-                showNotification('Please select a report type first!', 'error');
-        }
-    }
-    
-    function downloadMonthlyReport() {
-        // Group by month
-        const monthlyData = {};
-        transactions.forEach(t => {
-            const month = t.date.slice(0, 7);
-            if (!monthlyData[month]) {
-                monthlyData[month] = { income: 0, expense: 0 };
-            }
-            if (t.type === 'income') {
-                monthlyData[month].income += t.amount;
-            } else {
-                monthlyData[month].expense += t.amount;
-            }
-        });
-        
-        const months = Object.keys(monthlyData).sort((a, b) => b.localeCompare(a));
-        
-        // CSV Header
-        let csvContent = 'Month,Income,Expense,Net,Profit Margin (%)\n';
-        
-        // CSV Rows
-        months.forEach(month => {
-            const data = monthlyData[month];
-            const net = data.income - data.expense;
-            const margin = data.income > 0 ? ((net / data.income) * 100).toFixed(2) : '0.00';
-            
-            csvContent += `${month},${data.income.toFixed(2)},${data.expense.toFixed(2)},${net.toFixed(2)},${margin}\n`;
-        });
-        
-        // Download CSV
-        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = `monthly_report_${new Date().toISOString().slice(0, 10)}.csv`;
-        a.click();
-        URL.revokeObjectURL(url);
-        
-        showNotification('Monthly report downloaded as CSV!', 'success');
-    }
-    
-    function downloadCategoryReport() {
-        // Group by category
-        const categoryData = {};
-        transactions.forEach(t => {
-            if (!categoryData[t.category]) {
-                categoryData[t.category] = { 
-                    income: 0, 
-                    expense: 0, 
-                    count: 0
-                };
-            }
-            if (t.type === 'income') {
-                categoryData[t.category].income += t.amount;
-            } else {
-                categoryData[t.category].expense += t.amount;
-            }
-            categoryData[t.category].count++;
-        });
-        
-        const categories = Object.keys(categoryData).sort((a, b) => 
-            (categoryData[b].income + categoryData[b].expense) - 
-            (categoryData[a].income + categoryData[a].expense)
-        );
-        
-        // CSV Header
-        let csvContent = 'Category,Transactions,Income,Expense,Net,Status\n';
-        
-        // CSV Rows
-        categories.forEach(cat => {
-            const data = categoryData[cat];
-            const net = data.income - data.expense;
-            const status = net >= 0 ? 'Profit' : 'Loss';
-            
-            csvContent += `${cat},${data.count},${data.income.toFixed(2)},${data.expense.toFixed(2)},${net.toFixed(2)},${status}\n`;
-        });
-        
-        // Download CSV
-        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = `category_report_${new Date().toISOString().slice(0, 10)}.csv`;
-        a.click();
-        URL.revokeObjectURL(url);
-        
-        showNotification('Category report downloaded as CSV!', 'success');
-    }
-    
-    function downloadYearlyReport() {
-        // Group by year
-        const yearlyData = {};
-        transactions.forEach(t => {
-            const year = t.date.slice(0, 4);
-            if (!yearlyData[year]) {
-                yearlyData[year] = { income: 0, expense: 0 };
-            }
-            if (t.type === 'income') {
-                yearlyData[year].income += t.amount;
-            } else {
-                yearlyData[year].expense += t.amount;
-            }
-        });
-        
-        const years = Object.keys(yearlyData).sort((a, b) => b - a);
-        
-        // CSV Header
-        let csvContent = 'Year,Income,Expense,Net,Savings Rate (%),Monthly Average\n';
-        
-        // CSV Rows
-        years.forEach(year => {
-            const data = yearlyData[year];
-            const net = data.income - data.expense;
-            const savingsRate = data.income > 0 ? ((net / data.income) * 100).toFixed(2) : '0.00';
-            const monthlyAvg = (net / 12).toFixed(2);
-            
-            csvContent += `${year},${data.income.toFixed(2)},${data.expense.toFixed(2)},${net.toFixed(2)},${savingsRate},${monthlyAvg}\n`;
-        });
-        
-        // Download CSV
-        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = `yearly_report_${new Date().toISOString().slice(0, 10)}.csv`;
-        a.click();
-        URL.revokeObjectURL(url);
-        
-        showNotification('Yearly report downloaded as CSV!', 'success');
+        showNotification(`${type} report generated!`, "info");
     }
     
     function generateMonthlyReport(container) {
-        // Group by month
         const monthlyData = {};
         transactions.forEach(t => {
             const month = t.date.slice(0, 7);
             if (!monthlyData[month]) {
                 monthlyData[month] = { income: 0, expense: 0 };
             }
-            if (t.type === 'income') {
+            if (t.type === "income") {
                 monthlyData[month].income += t.amount;
             } else {
                 monthlyData[month].expense += t.amount;
@@ -4448,6 +2804,17 @@
         });
         
         const months = Object.keys(monthlyData).sort((a, b) => b.localeCompare(a));
+        
+        if (months.length === 0) {
+            container.innerHTML = `
+                <div class="empty-state">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>No Data Available</h3>
+                    <p>Add some transactions to generate reports</p>
+                </div>
+            `;
+            return;
+        }
         
         let html = `
             <h4 style="margin-bottom: 20px;">Monthly Financial Report</h4>
@@ -4475,7 +2842,7 @@
                     <td><strong>${month}</strong></td>
                     <td style="color: #10b981;">${formatCurrency(data.income)}</td>
                     <td style="color: #ef4444;">${formatCurrency(data.expense)}</td>
-                    <td style="color: ${net >= 0 ? '#10b981' : '#ef4444'}; font-weight: 700;">
+                    <td style="color: ${net >= 0 ? "#10b981" : "#ef4444"}; font-weight: 700;">
                         ${formatCurrency(net)}
                     </td>
                     <td>${margin}%</td>
@@ -4493,13 +2860,12 @@
     }
     
     function generateCategoryReport(container) {
-        // Group by category
         const categoryData = {};
         transactions.forEach(t => {
             if (!categoryData[t.category]) {
                 categoryData[t.category] = { income: 0, expense: 0, count: 0 };
             }
-            if (t.type === 'income') {
+            if (t.type === "income") {
                 categoryData[t.category].income += t.amount;
             } else {
                 categoryData[t.category].expense += t.amount;
@@ -4511,6 +2877,17 @@
             (categoryData[b].income + categoryData[b].expense) - 
             (categoryData[a].income + categoryData[a].expense)
         );
+        
+        if (categoriesList.length === 0) {
+            container.innerHTML = `
+                <div class="empty-state">
+                    <i class="fas fa-tags"></i>
+                    <h3>No Data Available</h3>
+                    <p>Add some transactions to generate reports</p>
+                </div>
+            `;
+            return;
+        }
         
         let html = `
             <h4 style="margin-bottom: 20px;">Category Report</h4>
@@ -4534,11 +2911,11 @@
             
             html += `
                 <tr>
-                    <td><strong>${cat}</strong></td>
+                    <td><strong>${escapeHtml(cat)}</strong></td>
                     <td>${data.count}</td>
                     <td style="color: #10b981;">${formatCurrency(data.income)}</td>
                     <td style="color: #ef4444;">${formatCurrency(data.expense)}</td>
-                    <td style="color: ${net >= 0 ? '#10b981' : '#ef4444'}; font-weight: 700;">
+                    <td style="color: ${net >= 0 ? "#10b981" : "#ef4444"}; font-weight: 700;">
                         ${formatCurrency(net)}
                     </td>
                 </tr>
@@ -4555,14 +2932,13 @@
     }
     
     function generateYearlyReport(container) {
-        // Group by year
         const yearlyData = {};
         transactions.forEach(t => {
             const year = t.date.slice(0, 4);
             if (!yearlyData[year]) {
                 yearlyData[year] = { income: 0, expense: 0 };
             }
-            if (t.type === 'income') {
+            if (t.type === "income") {
                 yearlyData[year].income += t.amount;
             } else {
                 yearlyData[year].expense += t.amount;
@@ -4570,6 +2946,17 @@
         });
         
         const years = Object.keys(yearlyData).sort((a, b) => b - a);
+        
+        if (years.length === 0) {
+            container.innerHTML = `
+                <div class="empty-state">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>No Data Available</h3>
+                    <p>Add some transactions to generate reports</p>
+                </div>
+            `;
+            return;
+        }
         
         let html = `
             <h4 style="margin-bottom: 20px;">Yearly Report</h4>
@@ -4597,7 +2984,7 @@
                     <td><strong>${year}</strong></td>
                     <td style="color: #10b981;">${formatCurrency(data.income)}</td>
                     <td style="color: #ef4444;">${formatCurrency(data.expense)}</td>
-                    <td style="color: ${net >= 0 ? '#10b981' : '#ef4444'}; font-weight: 700;">
+                    <td style="color: ${net >= 0 ? "#10b981" : "#ef4444"}; font-weight: 700;">
                         ${formatCurrency(net)}
                     </td>
                     <td>${savingsRate}%</td>
@@ -4614,31 +3001,31 @@
         container.innerHTML = html;
     }
     
-    // =================== BUDGET FUNCTIONS ===================
-    
+    // =================== BUDGET ===================
     function setBudget() {
-        const amount = prompt('Enter monthly budget amount:');
+        const amount = prompt("Enter monthly budget amount:");
         if (amount && !isNaN(parseFloat(amount))) {
             const budget = parseFloat(amount);
             localStorage.setItem(`${APP_NAME}_budget`, budget.toString());
-            
             updateBudgetView();
-            showNotification(`Monthly budget set to ${formatCurrency(budget)}`, 'success');
+            showNotification(`Monthly budget set to ${formatCurrency(budget)}`, "success");
         }
     }
     
     function updateBudgetView() {
-        const budget = parseFloat(localStorage.getItem(`${APP_NAME}_budget`) || '0');
+        const budget = parseFloat(localStorage.getItem(`${APP_NAME}_budget`) || "0");
         const currentMonth = new Date().toISOString().slice(0, 7);
         
         const monthExpense = transactions
-            .filter(t => t.type === 'expense' && t.date.startsWith(currentMonth))
+            .filter(t => t.type === "expense" && t.date.startsWith(currentMonth))
             .reduce((sum, t) => sum + t.amount, 0);
         
         const remaining = budget - monthExpense;
         const percentage = budget > 0 ? (monthExpense / budget) * 100 : 0;
         
-        const container = document.getElementById('budget-content');
+        const container = document.getElementById("budget-content");
+        
+        if (!container) return;
         
         if (budget <= 0) {
             container.innerHTML = `
@@ -4668,7 +3055,7 @@
                 </p>
                 
                 <div style="background: #f1f5f9; height: 20px; border-radius: 10px; overflow: hidden; margin-bottom: 20px;">
-                    <div style="background: ${percentage > 80 ? '#ef4444' : percentage > 50 ? '#f59e0b' : '#10b981'}; 
+                    <div style="background: ${percentage > 80 ? "#ef4444" : percentage > 50 ? "#f59e0b" : "#10b981"}; 
                          height: 100%; width: ${Math.min(percentage, 100)}%; 
                          transition: width 0.5s ease;">
                     </div>
@@ -4683,7 +3070,7 @@
                     </div>
                     <div>
                         <div style="font-size: 12px; color: #64748b;">Remaining</div>
-                        <div style="font-size: 20px; font-weight: 700; color: ${remaining >= 0 ? '#10b981' : '#ef4444'}">
+                        <div style="font-size: 20px; font-weight: 700; color: ${remaining >= 0 ? "#10b981" : "#ef4444"}">
                             ${formatCurrency(remaining)}
                         </div>
                     </div>
@@ -4697,137 +3084,43 @@
         `;
     }
     
-    // =================== EVENT LISTENERS ===================
-    
-    function setupEventListeners() {
-        console.log('Setting up event listeners...');
-        
-        // Admin PIN verification
-        const adminPinInput = document.getElementById('admin-pin-code');
-        if (adminPinInput) {
-            adminPinInput.addEventListener('keypress', function(e) {
-                if (e.key === 'Enter') {
-                    verifyAdminPin();
-                }
-            });
-        }
-        
-        // New password input
-        const newPasswordInput = document.getElementById('new-login-password');
-        if (newPasswordInput) {
-            newPasswordInput.addEventListener('keypress', function(e) {
-                if (e.key === 'Enter') {
-                    changeLoginPassword();
-                }
-            });
-        }
-        
-        // Settings change listeners
-        const currencySelect = document.getElementById('currency-setting');
-        const dateFormatSelect = document.getElementById('date-format-setting');
-        const themeSelect = document.getElementById('theme-setting');
-        
-        if (currencySelect) {
-            currencySelect.addEventListener('change', saveSettings);
-        }
-        
-        if (dateFormatSelect) {
-            dateFormatSelect.addEventListener('change', saveSettings);
-        }
-        
-        if (themeSelect) {
-            themeSelect.addEventListener('change', saveSettings);
-        }
-        
-        // Report type change listener
-        const reportTypeSelect = document.getElementById('report-type');
-        if (reportTypeSelect) {
-            reportTypeSelect.addEventListener('change', function() {
-                generateReport(this.value);
-            });
-        }
-        
-        // Chart month change listener
-        const chartMonthSelect = document.getElementById('chart-month');
-        if (chartMonthSelect) {
-            chartMonthSelect.addEventListener('change', updateChart);
-        }
-        
-        // Auto-save when leaving page
-        window.addEventListener('beforeunload', function() {
-            if (transactions.length > 0) {
-                saveAppData();
-            }
-        });
-        
-        // Periodic auto-save (every 30 seconds)
-        setInterval(() => {
-            if (transactions.length > 0) {
-                saveAppData();
-            }
-        }, 30000);
-        
-        // Check login session expiry every minute
-        setInterval(() => {
-            if (isLoggedIn) {
-                const loginData = localStorage.getItem(`${APP_NAME}_login`);
-                if (loginData) {
-                    const login = JSON.parse(loginData);
-                    const now = new Date().getTime();
-                    
-                    if (now >= login.expiry) {
-                        logout();
-                        showNotification('Login session expired', 'warning');
-                    }
-                }
-            }
-        }, 60000);
-        
-        console.log('Event listeners set up successfully');
+    // =================== PRINT FUNCTIONS ===================
+    function printDashboard() {
+        window.print();
     }
     
     // =================== CLEAR DATA ===================
-    
     function clearAllData() {
-        if (!isAdmin) {
-            showNotification('Admin access required to clear data', 'error');
+        if (!confirm("WARNING: This will delete ALL data including transactions, categories, and settings. This cannot be undone!")) {
             return;
         }
         
-        if (!confirm('WARNING: This will delete ALL data including transactions, categories, and settings. This cannot be undone!')) {
+        if (!confirm("Are you absolutely sure? This action cannot be reversed.")) {
             return;
         }
         
-        if (!confirm('Are you absolutely sure? This action cannot be reversed.')) {
-            return;
-        }
-        
-        // Clear all data
         localStorage.clear();
         
-        // Reset app state
         transactions = [];
         categories = [
-            'Salary', 'Business', 'Freelance', 'Investment',
-            'Food', 'Shopping', 'Transport', 'Entertainment',
-            'Bills', 'Healthcare', 'Education', 'Other'
+            "Salary", "Business", "Freelance", "Investment",
+            "Food", "Shopping", "Transport", "Entertainment",
+            "Bills", "Healthcare", "Education", "Other"
         ];
         settings = {
-            currency: 'USD',
-            dateFormat: 'YYYY-MM-DD',
-            theme: 'light',
+            currency: "USD",
+            dateFormat: "YYYY-MM-DD",
+            theme: "light",
             autoBackup: false,
-            adminPIN: adminPIN, // Keep admin PIN
             company: {
-                name: 'SHERKHALI GOVT. WOMEN'S COLLEGE',
-                address: '',
-                logoUrl: '',
+                name: "SHERKHALI GOVT. WOMEN'S COLLEGE",
+                address: "",
+                logoUrl: "",
                 logoData: null,
-                tagline: 'Track & Manage Your Finances'
+                tagline: "Track & Manage Your Finances"
             }
         };
         
-        // Update UI
         updateStats();
         updateRecentTransactions();
         updateAllTransactions();
@@ -4836,29 +3129,14 @@
         updateChart();
         generateReport();
         
-        showNotification('All data cleared successfully!', 'success');
+        showNotification("All data cleared successfully!", "success");
     }
     
-    // =================== INITIAL SETUP ===================
-    
-    // Initialize budget view
-    updateBudgetView();
-    
-    // Auto-hide loader after 3 seconds max
-    setTimeout(hideLoader, 3000);
-    
-    // Add shake animation for login error
-    const style = document.createElement('style');
-    style.textContent = `
-        @keyframes shake {
-            0%, 100% { transform: translateX(0); }
-            10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
-            20%, 40%, 60%, 80% { transform: translateX(5px); }
-        }
-    `;
-    document.head.appendChild(style);
+    // =================== AUTO SAVE ===================
+    setInterval(() => {
+        if (isLoggedIn && transactions.length > 0) saveAppData();
+    }, 30000);
     
     </script>
 </body>
-
 </html>
